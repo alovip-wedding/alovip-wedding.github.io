@@ -1,4 +1,4 @@
-﻿    /* ============================================================
+    /* ============================================================
    WEDDING INVITATION - ALL JAVASCRIPT
    ============================================================ */
 
@@ -6,18 +6,18 @@
         'use strict';
 
         /* ============================================================
-   CONFIG â€” Cáº¥u hÃ¬nh API
+   CONFIG — Cấu hình API
    ============================================================ */
         const CONFIG = {
-            // Apps Script â€” dÃ¹ng cho WRITE (no-cors, fire-and-forget)
+            // Apps Script — dùng cho WRITE (no-cors, fire-and-forget)
             API_URL: 'YOUR_APPS_SCRIPT_WEB_APP_URL',
-            // OpenSheet â€” dÃ¹ng cho READ (CORS-friendly)
+            // OpenSheet — dùng cho READ (CORS-friendly)
             SHEET_BASE: 'https://opensheet.elk.sh/YOUR_GOOGLE_SHEET_ID',
             API_TIMEOUT: 8000,
         };
 
         /* ============================================================
-   I18N â€” Translations
+   I18N — Translations
    ============================================================ */
         const LANG_STORAGE_KEY = 'wedding_lang';
         let currentLang = 'vi';
@@ -35,41 +35,41 @@
         const TRANSLATIONS = {
             vi: {
                 // Cover
-                cover_title: 'ThÆ° má»i cÆ°á»›i',
+                cover_title: 'Thư mời cưới',
                 cover_date: 'Ngày cưới sẽ cập nhật',
-                cover_invite_label: 'â”€â”€ ThÃ¢n Má»i â”€â”€',
-                cover_guest_default: 'QuÃ½ khÃ¡ch',
-                cover_open_btn: 'ðŸ’Œ Má»Ÿ Thiá»‡p',
+                cover_invite_label: '── Thân Mời ──',
+                cover_guest_default: 'Quý khách',
+                cover_open_btn: '💌 Mở Thiệp',
                 // Hero
-                hero_invite: 'TrÃ¢n trá»ng kÃ­nh má»i',
-                hero_subtitle: 'Ä‘áº¿n dá»± buá»•i tiá»‡c chung vui nhÃ¢n ngÃ y thÃ nh hÃ´n cá»§a chÃºng tÃ´i',
+                hero_invite: 'Trân trọng kính mời',
+                hero_subtitle: 'đến dự buổi tiệc chung vui nhân ngày thành hôn của chúng tôi',
                 // Couple
-                couple_title: 'ChÃº Rá»ƒ & CÃ´ DÃ¢u',
-                couple_groom: 'ðŸ¤µ ChÃº Rá»ƒ',
-                couple_bride: 'ðŸ‘° CÃ´ DÃ¢u',
+                couple_title: 'Chú Rể & Cô Dâu',
+                couple_groom: '🤵 Chú Rể',
+                couple_bride: '👰 Cô Dâu',
                 couple_groom_father: 'Gia đình chú rể',
                 couple_groom_mother: 'Thông tin sẽ cập nhật',
                 couple_groom_addr: 'Địa chỉ sẽ cập nhật',
                 couple_bride_mother: 'Gia đình cô dâu',
                 couple_bride_addr: 'Địa chỉ sẽ cập nhật',
                 // Events
-                events_title: 'Sá»± Kiá»‡n CÆ°á»›i',
-                event_thanhhon: 'Lá»… ThÃ nh HÃ´n',
+                events_title: 'Sự Kiện Cưới',
+                event_thanhhon: 'Lễ Thành Hôn',
                 event_thanhhon_date: 'Ngày cưới sẽ cập nhật',
                 event_thanhhon_ruocdau: 'Thời gian rước dâu sẽ cập nhật',
                 event_thanhhon_lamle: 'Thời gian làm lễ sẽ cập nhật',
                 event_thanhhon_donkhach: 'Thời gian đón khách sẽ cập nhật',
                 event_thanhhon_place: 'Địa điểm tổ chức sẽ cập nhật',
-                event_map: 'ðŸ—ºï¸ Xem báº£n Ä‘á»“',
+                event_map: '🗺️ Xem bản đồ',
                 // Countdown
-                countdown_title: 'Äáº¿m ngÆ°á»£c Ä‘áº¿n ngÃ y chung Ä‘Ã´i',
-                countdown_days: 'NgÃ y',
-                countdown_hours: 'Giá»',
-                countdown_mins: 'PhÃºt',
-                countdown_secs: 'GiÃ¢y',
-                countdown_passed: 'ChÃºng tÃ´i Ä‘Ã£ thÃ nh vá»£ chá»“ng! ðŸ’•',
+                countdown_title: 'Đếm ngược đến ngày chung đôi',
+                countdown_days: 'Ngày',
+                countdown_hours: 'Giờ',
+                countdown_mins: 'Phút',
+                countdown_secs: 'Giây',
+                countdown_passed: 'Chúng tôi đã thành vợ chồng! 💕',
                 // Story
-                story_title: 'CÃ¢u chuyá»‡n tÃ¬nh yÃªu',
+                story_title: 'Câu chuyện tình yêu',
                 story_1_title: 'Cột mốc sẽ cập nhật',
                 story_1_desc: 'Nội dung sẽ cập nhật.',
                 story_2_title: 'Cột mốc sẽ cập nhật',
@@ -83,90 +83,90 @@
                 story_6_title: 'Cột mốc sẽ cập nhật',
                 story_6_desc: 'Nội dung sẽ cập nhật.',
                 // Album
-                album_title: 'Album áº¢nh CÆ°á»›i',
+                album_title: 'Album Ảnh Cưới',
                 // Wishes
-                wishes_from_guests: 'Lá»i chÃºc tá»« khÃ¡ch má»i',
-                wishes_send: 'Gá»­i lá»i chÃºc',
-                wishes_name_label: 'ðŸ§‘ TÃªn cá»§a báº¡n',
-                wishes_name_placeholder: 'Nháº­p tÃªn cá»§a báº¡n',
-                wishes_msg_label: 'ðŸ’¬ Lá»i chÃºc',
-                wishes_msg_placeholder: 'Gá»­i lá»i chÃºc Ä‘áº¿n cÃ´ dÃ¢u chÃº rá»ƒ...',
-                wishes_submit: 'ðŸ’ Gá»­i lá»i chÃºc',
-                wishes_thanks: 'Cáº£m Æ¡n lá»i chÃºc cá»§a báº¡n! ðŸ’',
-                wishes_change: 'Thay Ä‘á»•i lá»i chÃºc',
-                wishes_load_more: 'Xem thÃªm lá»i chÃºc',
+                wishes_from_guests: 'Lời chúc từ khách mời',
+                wishes_send: 'Gửi lời chúc',
+                wishes_name_label: '🧑 Tên của bạn',
+                wishes_name_placeholder: 'Nhập tên của bạn',
+                wishes_msg_label: '💬 Lời chúc',
+                wishes_msg_placeholder: 'Gửi lời chúc đến cô dâu chú rể...',
+                wishes_submit: '💝 Gửi lời chúc',
+                wishes_thanks: 'Cảm ơn lời chúc của bạn! 💝',
+                wishes_change: 'Thay đổi lời chúc',
+                wishes_load_more: 'Xem thêm lời chúc',
                 // Banking
-                banking_title: 'Má»«ng CÆ°á»›i Online',
-                banking_intro: 'Sá»± hiá»‡n diá»‡n cá»§a báº¡n lÃ  niá»m vui vÃ  lÃ  mÃ³n quÃ  quÃ½ giÃ¡ nháº¥t. Náº¿u muá»‘n gá»­i thÃªm lá»i chÃºc phÃºc...',
-                banking_toggle: 'ðŸŽ Má»«ng cÆ°á»›i',
-                banking_toggle_hide: 'ðŸŽ áº¨n thÃ´ng tin',
+                banking_title: 'Mừng Cưới Online',
+                banking_intro: 'Sự hiện diện của bạn là niềm vui và là món quà quý giá nhất. Nếu muốn gửi thêm lời chúc phúc...',
+                banking_toggle: '🎁 Mừng cưới',
+                banking_toggle_hide: '🎁 Ẩn thông tin',
                 banking_account_label: 'STK',
-                banking_bank_label: 'NgÃ¢n hÃ ng',
-                banking_copy: 'ðŸ“‹ Copy STK',
-                banking_copied: 'âœ… ÄÃ£ copy!',
-                banking_copied_toast: 'ÄÃ£ copy sá»‘ tÃ i khoáº£n!',
+                banking_bank_label: 'Ngân hàng',
+                banking_copy: '📋 Copy STK',
+                banking_copied: '✅ Đã copy!',
+                banking_copied_toast: 'Đã copy số tài khoản!',
                 // RSVP
-                rsvp_title: 'XÃ¡c nháº­n tham dá»±',
-                rsvp_name_label: 'ðŸ§‘ Há» vÃ  tÃªn',
-                rsvp_name_placeholder: 'Nháº­p há» vÃ  tÃªn',
-                rsvp_phone_label: 'ðŸ“± Sá»‘ Ä‘iá»‡n thoáº¡i',
-                rsvp_phone_placeholder: 'Nháº­p sá»‘ Ä‘iá»‡n thoáº¡i',
-                rsvp_count_label: 'ðŸ‘¥ Sá»‘ ngÆ°á»i tham dá»±',
-                rsvp_attend_label: 'ðŸ½ï¸ QuÃ½ khÃ¡ch sáº½ tham dá»±?',
-                rsvp_yes: 'CÃ³, tÃ´i sáº½ Ä‘áº¿n',
-                rsvp_no: 'Ráº¥t tiáº¿c, tÃ´i khÃ´ng thá»ƒ',
-                rsvp_submit: 'âœ… XÃ¡c nháº­n',
-                rsvp_thanks_title: 'Cáº£m Æ¡n quÃ½ khÃ¡ch!',
-                rsvp_thanks_msg: 'ChÃºng tÃ´i ráº¥t vui khi nháº­n Ä‘Æ°á»£c xÃ¡c nháº­n cá»§a quÃ½ khÃ¡ch. Háº¹n gáº·p báº¡n táº¡i buá»•i tiá»‡c!',
-                rsvp_change: 'Thay Ä‘á»•i xÃ¡c nháº­n',
-                rsvp_popup_title: 'QuÃ½ khÃ¡ch sáº½ tham dá»±?',
-                rsvp_popup_msg: 'HÃ£y cho chÃºng tÃ´i biáº¿t báº¡n cÃ³ thá»ƒ Ä‘áº¿n chung vui cÃ¹ng chÃºng tÃ´i khÃ´ng nhÃ©!',
-                rsvp_popup_later: 'Äá»ƒ sau',
+                rsvp_title: 'Xác nhận tham dự',
+                rsvp_name_label: '🧑 Họ và tên',
+                rsvp_name_placeholder: 'Nhập họ và tên',
+                rsvp_phone_label: '📱 Số điện thoại',
+                rsvp_phone_placeholder: 'Nhập số điện thoại',
+                rsvp_count_label: '👥 Số người tham dự',
+                rsvp_attend_label: '🍽️ Quý khách sẽ tham dự?',
+                rsvp_yes: 'Có, tôi sẽ đến',
+                rsvp_no: 'Rất tiếc, tôi không thể',
+                rsvp_submit: '✅ Xác nhận',
+                rsvp_thanks_title: 'Cảm ơn quý khách!',
+                rsvp_thanks_msg: 'Chúng tôi rất vui khi nhận được xác nhận của quý khách. Hẹn gặp bạn tại buổi tiệc!',
+                rsvp_change: 'Thay đổi xác nhận',
+                rsvp_popup_title: 'Quý khách sẽ tham dự?',
+                rsvp_popup_msg: 'Hãy cho chúng tôi biết bạn có thể đến chung vui cùng chúng tôi không nhé!',
+                rsvp_popup_later: 'Để sau',
                 // Toasts
-                toast_wish_empty: 'Vui lÃ²ng nháº­p tÃªn vÃ  lá»i chÃºc!',
-                toast_rsvp_empty: 'Vui lÃ²ng nháº­p há» vÃ  tÃªn!',
-                toast_rsvp_thanks: 'Cáº£m Æ¡n báº¡n Ä‘Ã£ xÃ¡c nháº­n! ðŸŽ‰',
+                toast_wish_empty: 'Vui lòng nhập tên và lời chúc!',
+                toast_rsvp_empty: 'Vui lòng nhập họ và tên!',
+                toast_rsvp_thanks: 'Cảm ơn bạn đã xác nhận! 🎉',
                 // 404
                 notfound_title: '404',
-                notfound_msg: 'KhÃ´ng tÃ¬m tháº¥y thiá»‡p má»i',
+                notfound_msg: 'Không tìm thấy thiệp mời',
             },
             zh: {
                 // Cover
-                cover_title: 'å©šç¤¼é‚€è¯·å‡½',
-                cover_date: 'Ngày cưới sẽ cập nhật',
-                cover_invite_label: 'â”€â”€ è¯šæŒšé‚€è¯· â”€â”€',
-                cover_guest_default: 'å°Šè´µçš„å®¾å®¢',
-                cover_open_btn: 'ðŸ’Œ æ‰“å¼€è¯·æŸ¬',
+                cover_title: '婚礼邀请函',
+                cover_date: '2026年8月22日',
+                cover_invite_label: '── 诚挚邀请 ──',
+                cover_guest_default: '尊贵的宾客',
+                cover_open_btn: '💌 打开请柬',
                 // Hero
-                hero_invite: 'è¯šæŒšé‚€è¯·',
-                hero_subtitle: 'å‚åŠ æˆ‘ä»¬çš„å©šç¤¼å®´ä¼šï¼Œå…±åŒè§è¯æˆ‘ä»¬çš„å¹¸ç¦æ—¶åˆ»',
+                hero_invite: '诚挚邀请',
+                hero_subtitle: '参加我们的婚礼宴会，共同见证我们的幸福时刻',
                 // Couple
-                couple_title: 'æ–°éƒŽ & æ–°å¨˜',
-                couple_groom: 'ðŸ¤µ æ–°éƒŽ',
-                couple_bride: 'ðŸ‘° æ–°å¨˜',
-                couple_groom_father: 'Gia đình chú rể',
-                couple_groom_mother: 'Thông tin sẽ cập nhật',
-                couple_groom_addr: 'Địa chỉ sẽ cập nhật',
-                couple_bride_mother: 'Gia đình cô dâu',
-                couple_bride_addr: 'Địa chỉ sẽ cập nhật',
+                couple_title: '新郎 & 新娘',
+                couple_groom: '🤵 新郎',
+                couple_bride: '👰 新娘',
+                couple_groom_father: '父亲：<strong>Thông tin sẽ cập nhật</strong>',
+                couple_groom_mother: '母亲：<strong>Thông tin sẽ cập nhật</strong>',
+                couple_groom_addr: '广义省，阮严社，新山',
+                couple_bride_mother: '母亲：<strong>Thông tin sẽ cập nhật</strong>',
+                couple_bride_addr: '永隆市，隆德坊，隆平区',
                 // Events
-                events_title: 'å©šç¤¼æ´»åŠ¨',
-                event_thanhhon: 'ç»“å©šå…¸ç¤¼',
-                event_thanhhon_date: 'Ngày cưới sẽ cập nhật',
-                event_thanhhon_ruocdau: 'Thời gian rước dâu sẽ cập nhật',
-                event_thanhhon_lamle: 'Thời gian làm lễ sẽ cập nhật',
-                event_thanhhon_donkhach: 'Thời gian đón khách sẽ cập nhật',
-                event_thanhhon_place: 'Địa điểm tổ chức sẽ cập nhật',
-                event_map: 'ðŸ—ºï¸ æŸ¥çœ‹åœ°å›¾',
+                events_title: '婚礼活动',
+                event_thanhhon: '结婚典礼',
+                event_thanhhon_date: '2026年8月22日，星期六',
+                event_thanhhon_ruocdau: '迎亲：上午 7:00',
+                event_thanhhon_lamle: '婚礼仪式：上午 8:00',
+                event_thanhhon_donkhach: '恭候宾客：上午 8:30 起',
+                event_thanhhon_place: '新郎家 — 广义省阮严社新山村',
+                event_map: '🗺️ 查看地图',
                 // Countdown
-                countdown_title: 'å©šç¤¼å€’è®¡æ—¶',
-                countdown_days: 'å¤©',
-                countdown_hours: 'æ—¶',
-                countdown_mins: 'åˆ†',
-                countdown_secs: 'ç§’',
-                countdown_passed: 'æˆ‘ä»¬å·²ç»ç»“å©šå•¦ï¼ðŸ’•',
+                countdown_title: '婚礼倒计时',
+                countdown_days: '天',
+                countdown_hours: '时',
+                countdown_mins: '分',
+                countdown_secs: '秒',
+                countdown_passed: '我们已经结婚啦！💕',
                 // Story
-                story_title: 'çˆ±æƒ…æ•…äº‹',
+                story_title: '爱情故事',
                 story_1_title: 'Cột mốc sẽ cập nhật',
                 story_1_desc: 'Nội dung sẽ cập nhật.',
                 story_2_title: 'Cột mốc sẽ cập nhật',
@@ -180,88 +180,88 @@
                 story_6_title: 'Cột mốc sẽ cập nhật',
                 story_6_desc: 'Nội dung sẽ cập nhật.',
                 // Album
-                album_title: 'å©šçº±ç›¸å†Œ',
+                album_title: '婚纱相册',
                 // Wishes
-                wishes_from_guests: 'å®¾å®¢ç¥ç¦',
-                wishes_send: 'é€ä¸Šç¥ç¦',
-                wishes_name_label: 'ðŸ§‘ æ‚¨çš„å§“å',
-                wishes_name_placeholder: 'è¯·è¾“å…¥æ‚¨çš„å§“å',
-                wishes_msg_label: 'ðŸ’¬ ç¥ç¦è¯­',
-                wishes_msg_placeholder: 'é€ä¸Šæ‚¨å¯¹æ–°éƒŽæ–°å¨˜çš„ç¥ç¦...',
-                wishes_submit: 'ðŸ’ é€å‡ºç¥ç¦',
-                wishes_thanks: 'æ„Ÿè°¢æ‚¨çš„ç¥ç¦ï¼ðŸ’',
-                wishes_change: 'ä¿®æ”¹ç¥ç¦',
-                wishes_load_more: 'æŸ¥çœ‹æ›´å¤šç¥ç¦',
+                wishes_from_guests: '宾客祝福',
+                wishes_send: '送上祝福',
+                wishes_name_label: '🧑 您的姓名',
+                wishes_name_placeholder: '请输入您的姓名',
+                wishes_msg_label: '💬 祝福语',
+                wishes_msg_placeholder: '送上您对新郎新娘的祝福...',
+                wishes_submit: '💝 送出祝福',
+                wishes_thanks: '感谢您的祝福！💝',
+                wishes_change: '修改祝福',
+                wishes_load_more: '查看更多祝福',
                 // Banking
-                banking_title: 'åœ¨çº¿è´ºç¤¼',
-                banking_intro: 'æ‚¨çš„åˆ°æ¥å°±æ˜¯æœ€çè´µçš„ç¤¼ç‰©ã€‚å¦‚æžœæ‚¨æƒ³é€ä¸Šæ›´å¤šç¥ç¦...',
-                banking_toggle: 'ðŸŽ é€è´ºç¤¼',
-                banking_toggle_hide: 'ðŸŽ éšè—ä¿¡æ¯',
-                banking_account_label: 'è´¦å·',
-                banking_bank_label: 'é“¶è¡Œ',
-                banking_copy: 'ðŸ“‹ å¤åˆ¶è´¦å·',
-                banking_copied: 'âœ… å·²å¤åˆ¶ï¼',
-                banking_copied_toast: 'è´¦å·å·²å¤åˆ¶ï¼',
+                banking_title: '在线贺礼',
+                banking_intro: '您的到来就是最珍贵的礼物。如果您想送上更多祝福...',
+                banking_toggle: '🎁 送贺礼',
+                banking_toggle_hide: '🎁 隐藏信息',
+                banking_account_label: '账号',
+                banking_bank_label: '银行',
+                banking_copy: '📋 复制账号',
+                banking_copied: '✅ 已复制！',
+                banking_copied_toast: '账号已复制！',
                 // RSVP
-                rsvp_title: 'ç¡®è®¤å‡ºå¸­',
-                rsvp_name_label: 'ðŸ§‘ å§“å',
-                rsvp_name_placeholder: 'è¯·è¾“å…¥å§“å',
-                rsvp_phone_label: 'ðŸ“± ç”µè¯å·ç ',
-                rsvp_phone_placeholder: 'è¯·è¾“å…¥ç”µè¯å·ç ',
-                rsvp_count_label: 'ðŸ‘¥ å‡ºå¸­äººæ•°',
-                rsvp_attend_label: 'ðŸ½ï¸ æ‚¨æ˜¯å¦å‡ºå¸­ï¼Ÿ',
-                rsvp_yes: 'æ˜¯çš„ï¼Œæˆ‘ä¼šå‡ºå¸­',
-                rsvp_no: 'å¾ˆé—æ†¾ï¼Œæ— æ³•å‡ºå¸­',
-                rsvp_submit: 'âœ… ç¡®è®¤',
-                rsvp_thanks_title: 'æ„Ÿè°¢æ‚¨ï¼',
-                rsvp_thanks_msg: 'æˆ‘ä»¬å¾ˆé«˜å…´æ”¶åˆ°æ‚¨çš„ç¡®è®¤ã€‚æœŸå¾…åœ¨å©šå®´ä¸Šä¸Žæ‚¨ç›¸è§ï¼',
-                rsvp_change: 'ä¿®æ”¹ç¡®è®¤',
-                rsvp_popup_title: 'æ‚¨èƒ½å‡ºå¸­å—ï¼Ÿ',
-                rsvp_popup_msg: 'è¯·å‘Šè¯‰æˆ‘ä»¬æ‚¨æ˜¯å¦èƒ½æ¥å‚åŠ æˆ‘ä»¬çš„å©šå®´ï¼Œä¸Žæˆ‘ä»¬å…±äº«å–œæ‚¦ï¼',
-                rsvp_popup_later: 'ç¨åŽå†è¯´',
+                rsvp_title: '确认出席',
+                rsvp_name_label: '🧑 姓名',
+                rsvp_name_placeholder: '请输入姓名',
+                rsvp_phone_label: '📱 电话号码',
+                rsvp_phone_placeholder: '请输入电话号码',
+                rsvp_count_label: '👥 出席人数',
+                rsvp_attend_label: '🍽️ 您是否出席？',
+                rsvp_yes: '是的，我会出席',
+                rsvp_no: '很遗憾，无法出席',
+                rsvp_submit: '✅ 确认',
+                rsvp_thanks_title: '感谢您！',
+                rsvp_thanks_msg: '我们很高兴收到您的确认。期待在婚宴上与您相见！',
+                rsvp_change: '修改确认',
+                rsvp_popup_title: '您能出席吗？',
+                rsvp_popup_msg: '请告诉我们您是否能来参加我们的婚宴，与我们共享喜悦！',
+                rsvp_popup_later: '稍后再说',
                 // Toasts
-                toast_wish_empty: 'è¯·è¾“å…¥å§“åå’Œç¥ç¦è¯­ï¼',
-                toast_rsvp_empty: 'è¯·è¾“å…¥å§“åï¼',
-                toast_rsvp_thanks: 'æ„Ÿè°¢æ‚¨çš„ç¡®è®¤ï¼ðŸŽ‰',
+                toast_wish_empty: '请输入姓名和祝福语！',
+                toast_rsvp_empty: '请输入姓名！',
+                toast_rsvp_thanks: '感谢您的确认！🎉',
                 // 404
                 notfound_title: '404',
-                notfound_msg: 'æœªæ‰¾åˆ°é‚€è¯·å‡½',
+                notfound_msg: '未找到邀请函',
             },
             en: {
                 // Cover
                 cover_title: 'Wedding Invitation',
-                cover_date: 'Ngày cưới sẽ cập nhật',
-                cover_invite_label: 'â”€â”€ Cordially Invite â”€â”€',
+                cover_date: 'August 22, 2026',
+                cover_invite_label: '── Cordially Invite ──',
                 cover_guest_default: 'Dear Guest',
-                cover_open_btn: 'ðŸ’Œ Open Invitation',
+                cover_open_btn: '💌 Open Invitation',
                 // Hero
                 hero_invite: 'We cordially invite',
                 hero_subtitle: 'to share in the joy of our wedding celebration',
                 // Couple
                 couple_title: 'Groom & Bride',
-                couple_groom: 'ðŸ¤µ Groom',
-                couple_bride: 'ðŸ‘° Bride',
-                couple_groom_father: 'Gia đình chú rể',
-                couple_groom_mother: 'Thông tin sẽ cập nhật',
-                couple_groom_addr: 'Địa chỉ sẽ cập nhật',
-                couple_bride_mother: 'Gia đình cô dâu',
-                couple_bride_addr: 'Địa chỉ sẽ cập nhật',
+                couple_groom: '🤵 Groom',
+                couple_bride: '👰 Bride',
+                couple_groom_father: 'Father: <strong>Thông tin sẽ cập nhật</strong>',
+                couple_groom_mother: 'Mother: <strong>Thông tin sẽ cập nhật</strong>',
+                couple_groom_addr: 'Tan Son, Nguyen Nghiem Commune, Quang Ngai',
+                couple_bride_mother: 'Mother: <strong>Thông tin sẽ cập nhật</strong>',
+                couple_bride_addr: 'Location to be updated',
                 // Events
                 events_title: 'Wedding Events',
                 event_thanhhon: 'Wedding Ceremony',
-                event_thanhhon_date: 'Ngày cưới sẽ cập nhật',
-                event_thanhhon_ruocdau: 'Thời gian rước dâu sẽ cập nhật',
-                event_thanhhon_lamle: 'Thời gian làm lễ sẽ cập nhật',
-                event_thanhhon_donkhach: 'Thời gian đón khách sẽ cập nhật',
-                event_thanhhon_place: 'Groom\'s home â€” Tan Son Hamlet, Nguyen Nghiem Commune, Quang Ngai',
-                event_map: 'ðŸ—ºï¸ View map',
+                event_thanhhon_date: 'Saturday, August 22, 2026',
+                event_thanhhon_ruocdau: 'Bridal procession: 7:00 AM',
+                event_thanhhon_lamle: 'Ceremony: 8:00 AM',
+                event_thanhhon_donkhach: 'Guest reception: from 8:30 AM',
+                event_thanhhon_place: 'Groom\'s home — Location to be updated',
+                event_map: '🗺️ View map',
                 // Countdown
                 countdown_title: 'Counting down to our big day',
                 countdown_days: 'Days',
                 countdown_hours: 'Hours',
                 countdown_mins: 'Minutes',
                 countdown_secs: 'Seconds',
-                countdown_passed: 'We are now married! ðŸ’•',
+                countdown_passed: 'We are now married! 💕',
                 // Story
                 story_title: 'Our Love Story',
                 story_1_title: 'Cột mốc sẽ cập nhật',
@@ -281,35 +281,35 @@
                 // Wishes
                 wishes_from_guests: 'Wishes from guests',
                 wishes_send: 'Send your wishes',
-                wishes_name_label: 'ðŸ§‘ Your name',
+                wishes_name_label: '🧑 Your name',
                 wishes_name_placeholder: 'Enter your name',
-                wishes_msg_label: 'ðŸ’¬ Your wish',
+                wishes_msg_label: '💬 Your wish',
                 wishes_msg_placeholder: 'Send your wishes to the bride and groom...',
-                wishes_submit: 'ðŸ’ Send wish',
-                wishes_thanks: 'Thank you for your wishes! ðŸ’',
+                wishes_submit: '💝 Send wish',
+                wishes_thanks: 'Thank you for your wishes! 💝',
                 wishes_change: 'Edit wish',
                 wishes_load_more: 'Load more wishes',
                 // Banking
                 banking_title: 'Online Wedding Gift',
                 banking_intro: 'Your presence is the greatest gift. If you would like to send your blessings...',
-                banking_toggle: 'ðŸŽ Send gift',
-                banking_toggle_hide: 'ðŸŽ Hide info',
+                banking_toggle: '🎁 Send gift',
+                banking_toggle_hide: '🎁 Hide info',
                 banking_account_label: 'Account',
                 banking_bank_label: 'Bank',
-                banking_copy: 'ðŸ“‹ Copy account',
-                banking_copied: 'âœ… Copied!',
+                banking_copy: '📋 Copy account',
+                banking_copied: '✅ Copied!',
                 banking_copied_toast: 'Account number copied!',
                 // RSVP
                 rsvp_title: 'RSVP',
-                rsvp_name_label: 'ðŸ§‘ Full name',
+                rsvp_name_label: '🧑 Full name',
                 rsvp_name_placeholder: 'Enter your full name',
-                rsvp_phone_label: 'ðŸ“± Phone number',
+                rsvp_phone_label: '📱 Phone number',
                 rsvp_phone_placeholder: 'Enter your phone number',
-                rsvp_count_label: 'ðŸ‘¥ Number of guests',
-                rsvp_attend_label: 'ðŸ½ï¸ Will you attend?',
+                rsvp_count_label: '👥 Number of guests',
+                rsvp_attend_label: '🍽️ Will you attend?',
                 rsvp_yes: 'Yes, I will attend',
                 rsvp_no: 'Sorry, I cannot make it',
-                rsvp_submit: 'âœ… Confirm',
+                rsvp_submit: '✅ Confirm',
                 rsvp_thanks_title: 'Thank you!',
                 rsvp_thanks_msg: 'We are delighted to receive your confirmation. See you at the celebration!',
                 rsvp_change: 'Edit RSVP',
@@ -319,7 +319,7 @@
                 // Toasts
                 toast_wish_empty: 'Please enter your name and wish!',
                 toast_rsvp_empty: 'Please enter your full name!',
-                toast_rsvp_thanks: 'Thank you for your confirmation! ðŸŽ‰',
+                toast_rsvp_thanks: 'Thank you for your confirmation! 🎉',
                 // 404
                 notfound_title: '404',
                 notfound_msg: 'Invitation not found',
@@ -344,7 +344,7 @@
             });
         }
 
-        const LANG_FLAGS = { vi: 'ðŸ‡»ðŸ‡³', en: 'ðŸ‡ºðŸ‡¸', zh: 'ðŸ‡¨ðŸ‡³' };
+        const LANG_FLAGS = { vi: '🇻🇳', en: '🇺🇸', zh: '🇨🇳' };
 
         function setLanguage(lang) {
             if (!TRANSLATIONS[lang]) return;
@@ -359,7 +359,7 @@
         }
 
         /* ============================================================
-   API CLIENT â€” OpenSheet (read) + Apps Script (write, no-cors)
+   API CLIENT — OpenSheet (read) + Apps Script (write, no-cors)
    ============================================================ */
         let _sheetCache = null;
 
@@ -403,7 +403,7 @@
                     const rows = await this._getSheet();
                     if (Array.isArray(rows)) {
                         const row = rows.find(r => String(r.ID) === id);
-                        if (row) return { id: row.ID, name: row['TÃªn gá»i'], phone: row['Sá»‘ Ä‘iá»‡n thoáº¡i'], note: row['Ghi chÃº'], attend_wedding: row['Tham dá»± tiá»‡c cÆ°á»›i'] === 'TRUE', wish: row['Lá»i chÃºc'] };
+                        if (row) return { id: row.ID, name: row['Tên gọi'], phone: row['Số điện thoại'], note: row['Ghi chú'], attend_wedding: row['Tham dự tiệc cưới'] === 'TRUE', wish: row['Lời chúc'] };
                     }
                 } catch (e) {
                     console.warn('Guest lookup failed:', e);
@@ -416,8 +416,8 @@
                 try {
                     const rows = await this._getSheet();
                     if (Array.isArray(rows)) {
-                        rows.filter(r => r['Lá»i chÃºc']).forEach(r => {
-                            wishes.push({ name: r['TÃªn gá»i'], message: r['Lá»i chÃºc'], timestamp: r['Thá»i gian'] || '' });
+                        rows.filter(r => r['Lời chúc']).forEach(r => {
+                            wishes.push({ name: r['Tên gọi'], message: r['Lời chúc'], timestamp: r['Thời gian'] || '' });
                         });
                     }
                 } catch (e) { /* ignore */ }
@@ -427,10 +427,10 @@
                     if (Array.isArray(passerbyRows)) {
                         passerbyRows.forEach(r => {
                             const vals = Object.values(r);
-                            const name = r['Name'] || r['TÃªn'] || r['TÃªn gá»i'] || vals[0];
-                            const msg = r['Wish'] || r['Lá»i chÃºc'] || vals[1];
-                            const ts = r['Timestamp'] || r['Thá»i gian'] || vals[2] || '';
-                            if (msg) wishes.push({ name: name || 'áº¨n danh', message: msg, timestamp: ts });
+                            const name = r['Name'] || r['Tên'] || r['Tên gọi'] || vals[0];
+                            const msg = r['Wish'] || r['Lời chúc'] || vals[1];
+                            const ts = r['Timestamp'] || r['Thời gian'] || vals[2] || '';
+                            if (msg) wishes.push({ name: name || 'Ẩn danh', message: msg, timestamp: ts });
                         });
                     }
                 } catch (e) { /* ignore */ }
@@ -454,7 +454,7 @@
         };
 
         /* ============================================================
-   URL ROUTING â€” Äá»c ID tá»« URL
+   URL ROUTING — Đọc ID từ URL
    ============================================================ */
         function getIdFromURL() {
             const path = window.location.pathname.replace(/^\/|\/$/g, '');
@@ -462,7 +462,7 @@
         }
 
         /* ============================================================
-   PERSONALIZATION â€” Hiá»ƒn thá»‹ thÃ´ng tin khÃ¡ch má»i
+   PERSONALIZATION — Hiển thị thông tin khách mời
    ============================================================ */
         let currentGuest = null;
 
@@ -539,7 +539,7 @@
                 if (countEl) countEl.textContent = guest.num_guests;
             }
 
-            // Náº¿u Ä‘Ã£ RSVP trÆ°á»›c Ä‘Ã³ (check tá»« sheet)
+            // Nếu đã RSVP trước đó (check từ sheet)
             if (guest.attend_wedding) {
                 const rsvpForm = document.getElementById('rsvpForm');
                 const rsvpSuccess = document.getElementById('rsvpSuccess');
@@ -564,7 +564,7 @@
                 applyPersonalization(currentGuest);
                 prefillForms(currentGuest);
             } else {
-                // No ID â€” hide RSVP form (personal), but keep wishes visible for everyone
+                // No ID — hide RSVP form (personal), but keep wishes visible for everyone
                 const rsvpSection = $('.rsvp');
                 if (rsvpSection) rsvpSection.style.display = 'none';
             }
@@ -867,7 +867,7 @@
 
         function startCountdown() {
             if (!WEDDING_DATE) {
-                const section = .countdown;
+                const section = $('.countdown');
                 if (section) section.style.display = 'none';
                 return;
             }
@@ -912,12 +912,12 @@
             if (!list) return;
             const card = document.createElement('div');
             card.className = 'wish-card';
-            const timeStr = w.time || (w.timestamp ? new Date(w.timestamp).toLocaleDateString('vi-VN') : 'Vá»«a xong');
+            const timeStr = w.time || (w.timestamp ? new Date(w.timestamp).toLocaleDateString('vi-VN') : 'Vừa xong');
             card.innerHTML = `
         <div class="wish-card__msg">"${escapeHtml(w.message)}"</div>
         <div class="wish-card__meta">
-          <span class="wish-card__name">â€” ${escapeHtml(w.name || 'áº¨n danh')}</span>
-          <span>ðŸ• ${escapeHtml(timeStr)}</span>
+          <span class="wish-card__name">— ${escapeHtml(w.name || 'Ẩn danh')}</span>
+          <span>🕐 ${escapeHtml(timeStr)}</span>
         </div>
       `;
             list.appendChild(card);
@@ -1240,7 +1240,7 @@
                 currentIdx = idx;
                 const src = albumImages[idx] || albumImages[0];
                 content.style.background = '#000';
-                content.innerHTML = `<img src="${src}" alt="áº¢nh cÆ°á»›i ${idx + 1}" style="max-width:100%;max-height:100%;object-fit:contain;border-radius:8px">`;
+                content.innerHTML = `<img src="${src}" alt="Ảnh cưới ${idx + 1}" style="max-width:100%;max-height:100%;object-fit:contain;border-radius:8px">`;
             }
 
             items.forEach(item => {
@@ -1394,4 +1394,3 @@
         });
 
     })();
-
