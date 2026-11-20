@@ -133,7 +133,7 @@
             zh: {
                 // Cover
                 cover_title: '婚礼邀请函',
-                cover_date: '2026年8月22日',
+                cover_date: '日期待更新',
                 cover_invite_label: '── 诚挚邀请 ──',
                 cover_guest_default: '尊贵的宾客',
                 cover_open_btn: '💌 打开请柬',
@@ -152,7 +152,7 @@
                 // Events
                 events_title: '婚礼活动',
                 event_thanhhon: '结婚典礼',
-                event_thanhhon_date: '2026年8月22日，星期六',
+                event_thanhhon_date: '日期待更新',
                 event_thanhhon_ruocdau: '迎亲：上午 7:00',
                 event_thanhhon_lamle: '婚礼仪式：上午 8:00',
                 event_thanhhon_donkhach: '恭候宾客：上午 8:30 起',
@@ -230,7 +230,7 @@
             en: {
                 // Cover
                 cover_title: 'Wedding Invitation',
-                cover_date: 'August 22, 2026',
+                cover_date: 'Wedding date to be updated',
                 cover_invite_label: '── Cordially Invite ──',
                 cover_guest_default: 'Dear Guest',
                 cover_open_btn: '💌 Open Invitation',
@@ -243,13 +243,13 @@
                 couple_bride: '👰 Bride',
                 couple_groom_father: 'Father: <strong>Thông tin sẽ cập nhật</strong>',
                 couple_groom_mother: 'Mother: <strong>Thông tin sẽ cập nhật</strong>',
-                couple_groom_addr: 'Tan Son, Nguyen Nghiem Commune, Quang Ngai',
+                couple_groom_addr: 'Location to be updated',
                 couple_bride_mother: 'Mother: <strong>Thông tin sẽ cập nhật</strong>',
                 couple_bride_addr: 'Location to be updated',
                 // Events
                 events_title: 'Wedding Events',
                 event_thanhhon: 'Wedding Ceremony',
-                event_thanhhon_date: 'Saturday, August 22, 2026',
+                event_thanhhon_date: 'Wedding date to be updated',
                 event_thanhhon_ruocdau: 'Bridal procession: 7:00 AM',
                 event_thanhhon_lamle: 'Ceremony: 8:00 AM',
                 event_thanhhon_donkhach: 'Guest reception: from 8:30 AM',
@@ -273,7 +273,7 @@
                 story_4_title: 'Cột mốc sẽ cập nhật',
                 story_4_desc: 'Nội dung sẽ cập nhật.',
                 story_5_title: 'Cột mốc sẽ cập nhật',
-                story_5_desc: 'A heartwarming vu quy ceremony was held at the bride\'s home in Vinh Long...',
+                story_5_desc: 'Content to be updated.',
                 story_6_title: 'Cột mốc sẽ cập nhật',
                 story_6_desc: 'Nội dung sẽ cập nhật.',
                 // Album
