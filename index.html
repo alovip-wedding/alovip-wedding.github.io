@@ -1,0 +1,405 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Tráº§n KhÃ¡nh ToÃ n & Tráº§n LÃª KhÃ¡nh Há»“ng</title>
+    <meta name="description" content="Tráº§n KhÃ¡nh ToÃ n & Tráº§n LÃª KhÃ¡nh Há»“ng">
+    <meta property="og:title" content="Tráº§n KhÃ¡nh ToÃ n & Tráº§n LÃª KhÃ¡nh Há»“ng - Thiá»‡p CÆ°á»›i">
+    <meta property="og:description" content="TrÃ¢n trá»ng kÃ­nh má»i báº¡n Ä‘áº¿n dá»± tiá»‡c cÆ°á»›i cá»§a chÃºng tÃ´i">
+    <meta name="theme-color" content="#8B0000">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=25">
+</head>
+<body>
+
+<!-- Scroll Progress -->
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- Confetti Canvas -->
+<canvas class="confetti-canvas" id="confettiCanvas"></canvas>
+
+<!-- Falling Petals -->
+<div class="petals-container" id="petalsContainer"></div>
+
+<!-- Toast Notification -->
+<div class="toast" id="toast"></div>
+
+<!-- Phone Frame Wrapper -->
+<div class="phone-frame" id="phoneFrame">
+
+    <!-- ==================== COVER ==================== -->
+    <section class="cover" id="cover">
+        <canvas class="particles-canvas" id="particlesCanvas"></canvas>
+
+        <!-- Corner Ornaments -->
+        <div class="ornament ornament--tl">
+            <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M10 10 Q10 60 60 60 Q10 60 10 110" stroke="rgba(212,175,55,0.5)" stroke-width="1.5" fill="none"/>
+                <path d="M5 5 Q5 40 40 40" stroke="rgba(212,175,55,0.4)" stroke-width="1" fill="none"/>
+                <circle cx="10" cy="10" r="3" fill="rgba(212,175,55,0.5)"/>
+                <path d="M20 15 Q30 20 25 35 Q20 20 15 25Z" fill="rgba(212,175,55,0.15)"/>
+                <path d="M15 20 Q25 25 22 38 Q18 25 12 28Z" fill="rgba(212,175,55,0.1)"/>
+                <path d="M30 10 Q35 18 30 28 Q25 18 30 10Z" fill="rgba(212,175,55,0.12)"/>
+                <circle cx="40" cy="12" r="1.5" fill="rgba(212,175,55,0.3)"/>
+                <circle cx="12" cy="42" r="1.5" fill="rgba(212,175,55,0.3)"/>
+            </svg>
+        </div>
+        <div class="ornament ornament--tr">
+            <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M10 10 Q10 60 60 60 Q10 60 10 110" stroke="rgba(212,175,55,0.5)" stroke-width="1.5" fill="none"/>
+                <path d="M5 5 Q5 40 40 40" stroke="rgba(212,175,55,0.4)" stroke-width="1" fill="none"/>
+                <circle cx="10" cy="10" r="3" fill="rgba(212,175,55,0.5)"/>
+                <path d="M20 15 Q30 20 25 35 Q20 20 15 25Z" fill="rgba(212,175,55,0.15)"/>
+                <path d="M15 20 Q25 25 22 38 Q18 25 12 28Z" fill="rgba(212,175,55,0.1)"/>
+                <path d="M30 10 Q35 18 30 28 Q25 18 30 10Z" fill="rgba(212,175,55,0.12)"/>
+                <circle cx="40" cy="12" r="1.5" fill="rgba(212,175,55,0.3)"/>
+                <circle cx="12" cy="42" r="1.5" fill="rgba(212,175,55,0.3)"/>
+            </svg>
+        </div>
+        <div class="ornament ornament--bl">
+            <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M10 10 Q10 60 60 60 Q10 60 10 110" stroke="rgba(212,175,55,0.5)" stroke-width="1.5" fill="none"/>
+                <path d="M5 5 Q5 40 40 40" stroke="rgba(212,175,55,0.4)" stroke-width="1" fill="none"/>
+                <circle cx="10" cy="10" r="3" fill="rgba(212,175,55,0.5)"/>
+                <path d="M20 15 Q30 20 25 35 Q20 20 15 25Z" fill="rgba(212,175,55,0.15)"/>
+            </svg>
+        </div>
+        <div class="ornament ornament--br">
+            <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M10 10 Q10 60 60 60 Q10 60 10 110" stroke="rgba(212,175,55,0.5)" stroke-width="1.5" fill="none"/>
+                <path d="M5 5 Q5 40 40 40" stroke="rgba(212,175,55,0.4)" stroke-width="1" fill="none"/>
+                <circle cx="10" cy="10" r="3" fill="rgba(212,175,55,0.5)"/>
+                <path d="M20 15 Q30 20 25 35 Q20 20 15 25Z" fill="rgba(212,175,55,0.15)"/>
+            </svg>
+        </div>
+
+        <!-- Cover Content -->
+        <div class="cover__content">
+            <!-- Couple Image -->
+            <div class="cover__chibi">
+                <img src="images/placeholder.svg?v=1" alt="KhÃ¡nh ToÃ n & KhÃ¡nh Há»“ng">
+            </div>
+
+            <div class="cover__names" data-i18n="cover_title">ThÆ° má»i cÆ°á»›i</div>
+            <div class="cover__heart"><span>KhÃ¡nh ToÃ n â¦ KhÃ¡nh Há»“ng</span></div>
+            <div class="cover__date" data-i18n="cover_date">22 thÃ¡ng 8, 2026</div>
+            <p class="guest-invite-label" data-i18n="cover_invite_label">â”€â”€ ThÃ¢n Má»i â”€â”€</p>
+            <h2 id="guest-title-name" class="guest-name-display" data-i18n="cover_guest_default">QuÃ½ khÃ¡ch</h2>
+            <img id="guest-photo" class="guest-photo hidden" src="" alt="KhÃ¡ch má»i"
+                 onerror="this.classList.add('hidden')">
+            <button class="cover__btn" id="openBtn" aria-label="Má»Ÿ thiá»‡p">
+                <span data-i18n="cover_open_btn">ðŸ’Œ Má»Ÿ Thiá»‡p</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- ==================== MAIN CONTENT ==================== -->
+    <div class="main-content" id="mainContent">
+
+        <!-- SECTION 1: HERO INVITATION -->
+        <section class="section section--full hero" data-section="invitation">
+            <div class="hero__kinhMoi anim" data-i18n="hero_invite">TrÃ¢n trá»ng kÃ­nh má»i</div>
+            <h2 id="invite-guest-name" class="guest-name-display anim" data-i18n="cover_guest_default">QuÃ½ khÃ¡ch</h2>
+            <p class="hero__subtitle anim" data-i18n="hero_subtitle">Ä‘áº¿n dá»± buá»•i tiá»‡c chung vui nhÃ¢n ngÃ y thÃ nh hÃ´n cá»§a chÃºng tÃ´i</p>
+            <div class="hero__chibi anim anim--scale">
+                <img src="images/placeholder.svg?v=1" alt="KhÃ¡nh ToÃ n & KhÃ¡nh Há»“ng">
+            </div>
+            <div class="hero__names anim">
+                KhÃ¡nh ToÃ n
+                <span class="hero__amp">&</span>
+                KhÃ¡nh Há»“ng
+            </div>
+            <div class="hero__ornament anim">â§</div>
+        </section>
+
+        <!-- SECTION 2: BRIDE & GROOM -->
+        <section class="section couple" data-section="couple">
+            <div class="section__title anim" data-i18n="couple_title">ChÃº Rá»ƒ & CÃ´ DÃ¢u</div>
+
+            <div class="couple__card anim anim--left">
+                <div class="couple__role" data-i18n="couple_groom">ðŸ¤µ ChÃº Rá»ƒ</div>
+                <div class="couple__avatar">
+                    <img src="images/placeholder.svg?v=1" alt="ChÃº rá»ƒ - Tráº§n KhÃ¡nh ToÃ n">
+                </div>
+                <div class="couple__name">Tráº§n KhÃ¡nh ToÃ n</div>
+                <div class="couple__info">
+                    <span data-i18n="couple_groom_father">Con Ã´ng: <strong>Tráº§n VÄƒn NÃ´</strong></span>
+                    <span data-i18n="couple_groom_mother">VÃ  bÃ : <strong>Nguyá»…n Thá»‹ Thanh Chi</strong></span>
+                    <span style="margin-top:4px;font-size:13px;opacity:0.8" data-i18n="couple_groom_addr">TÃ¢n SÆ¡n, xÃ£ Nguyá»…n NghiÃªm, Quáº£ng NgÃ£i</span>
+                </div>
+            </div>
+
+            <div class="couple__hearts anim">â¤ & â¤</div>
+
+            <div class="couple__card anim anim--right">
+                <div class="couple__role" data-i18n="couple_bride">ðŸ‘° CÃ´ DÃ¢u</div>
+                <div class="couple__avatar">
+                    <img src="images/placeholder.svg?v=1" alt="CÃ´ dÃ¢u - Tráº§n LÃª KhÃ¡nh Há»“ng">
+                </div>
+                <div class="couple__name">Tráº§n LÃª KhÃ¡nh Há»“ng</div>
+                <div class="couple__info">
+                    <span data-i18n="couple_bride_mother">Con bÃ : <strong>LÃª Thá»‹ Há»“ng Tháº¯m</strong></span>
+                    <span style="margin-top:4px;font-size:13px;opacity:0.8" data-i18n="couple_bride_addr">KhÃ³m Long BÃ¬nh, phÆ°á»ng Long Äá»©c, VÄ©nh Long</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: EVENTS -->
+        <section class="section events" data-section="events">
+            <div class="section__title anim" data-i18n="events_title">Sá»± Kiá»‡n CÆ°á»›i</div>
+
+            <div class="event-card anim">
+                <div class="event-card__type"><span>ðŸ’’</span><span data-i18n="event_thanhhon">Lá»… ThÃ nh HÃ´n</span></div>
+                <div class="event-card__detail"><span>ðŸ“…</span><span data-i18n="event_thanhhon_date">Thá»© Báº£y, 22 thÃ¡ng 08, 2026</span></div>
+                <div class="event-card__detail"><span>ðŸš—</span><span data-i18n="event_thanhhon_ruocdau">RÆ°á»›c dÃ¢u: 7:00 sÃ¡ng</span></div>
+                <div class="event-card__detail"><span>ðŸ’</span><span data-i18n="event_thanhhon_lamle">LÃ m lá»…: 8:00 sÃ¡ng</span></div>
+                <div class="event-card__detail"><span>ðŸ¥‚</span><span data-i18n="event_thanhhon_donkhach">ÄÃ³n khÃ¡ch: tá»« 8:30 sÃ¡ng</span></div>
+                <div class="event-card__detail"><span>ðŸ“</span><span data-i18n="event_thanhhon_place">TÆ° gia nhÃ  trai â€” ThÃ´n TÃ¢n SÆ¡n, XÃ£ Nguyá»…n NghiÃªm, Quáº£ng NgÃ£i</span></div>
+                <a href="#" target="_blank" rel="noopener" class="event-card__map" data-i18n="event_map">ðŸ—ºï¸ Xem báº£n Ä‘á»“</a>
+            </div>
+        </section>
+
+        <!-- SECTION 4: COUNTDOWN -->
+        <section class="section section--half countdown" data-section="countdown">
+            <div class="section__title anim" data-i18n="countdown_title">Äáº¿m ngÆ°á»£c Ä‘áº¿n ngÃ y chung Ä‘Ã´i</div>
+            <div class="countdown__boxes anim" id="countdownBoxes">
+                <div class="countdown__box">
+                    <div class="countdown__number" id="cdDays">--</div>
+                    <div class="countdown__label" data-i18n="countdown_days">NgÃ y</div>
+                </div>
+                <div class="countdown__box">
+                    <div class="countdown__number" id="cdHours">--</div>
+                    <div class="countdown__label" data-i18n="countdown_hours">Giá»</div>
+                </div>
+                <div class="countdown__box">
+                    <div class="countdown__number" id="cdMins">--</div>
+                    <div class="countdown__label" data-i18n="countdown_mins">PhÃºt</div>
+                </div>
+                <div class="countdown__box">
+                    <div class="countdown__number" id="cdSecs">--</div>
+                    <div class="countdown__label" data-i18n="countdown_secs">GiÃ¢y</div>
+                </div>
+            </div>
+            <div class="countdown__passed anim" id="countdownPassed" style="display:none" data-i18n="countdown_passed">
+                ChÃºng tÃ´i Ä‘Ã£ thÃ nh vá»£ chá»“ng! ðŸ’•
+            </div>
+        </section>
+
+        <!-- SECTION 5: LOVE STORY -->
+        <section class="section story" data-section="story">
+            <div class="section__title anim" data-i18n="story_title">CÃ¢u chuyá»‡n tÃ¬nh yÃªu</div>
+            <div class="timeline">
+                <div class="timeline__item anim">
+                    <div class="timeline__dot"></div>
+                    <div class="timeline__year">—</div>
+                    <div class="timeline__title" data-i18n="story_1_title">Láº§n Ä‘áº§u gáº·p gá»¡</div>
+                    <div class="timeline__desc" data-i18n="story_1_desc">ChÃºng tÃ´i quen biáº¿t vÃ  lÃ m viá»‡c cÃ¹ng nhau...</div>
+                    <div class="timeline__img">
+                        <img src="images/placeholder.svg?v=1" loading="lazy">
+                    </div>
+
+                </div>
+                <div class="timeline__item anim">
+                    <div class="timeline__dot"></div>
+                    <div class="timeline__year">—</div>
+                    <div class="timeline__title" data-i18n="story_2_title">Báº¯t Ä‘áº§u háº¹n hÃ²</div>
+                    <div class="timeline__desc" data-i18n="story_2_desc">Sau nhiá»u láº§n trÃ² chuyá»‡n, chÃºng tÃ´i chÃ­nh thá»©c yÃªu nhau vá»›i lá»i tá» tÃ¬nh táº¡i Giang Äiá»n...</div>
+                    <div class="timeline__img">
+                        <img src="images/placeholder.svg?v=1" loading="lazy">
+                    </div>
+                </div>
+                <div class="timeline__item anim">
+                    <div class="timeline__dot"></div>
+                    <div class="timeline__year">—</div>
+                    <div class="timeline__title" data-i18n="story_3_title">Lá»i cáº§u hÃ´n</div>
+                    <div class="timeline__desc" data-i18n="story_3_desc">Anh Ä‘Ã£ cáº§u hÃ´n vá»›i lá»i há»©a bÃªn nhau trá»n Ä‘á»i...</div>
+                    <div class="timeline__img">
+                        <img src="images/placeholder.svg?v=1" loading="lazy">
+                    </div>
+                </div>
+                <div class="timeline__item anim">
+                    <div class="timeline__dot"></div>
+                    <div class="timeline__year">—</div>
+                    <div class="timeline__title" data-i18n="story_4_title">Lá»… Ä‘Ã­nh hÃ´n</div>
+                    <div class="timeline__desc" data-i18n="story_4_desc">Má»™t lá»… Ä‘Ã­nh hÃ´n Ä‘Ã£ Ä‘Æ°á»£c tá»• chá»©c cho Ä‘Ã´i mÃ¬nh...</div>
+                    <div class="timeline__img">
+                        <img src="images/placeholder.svg?v=1" loading="lazy">
+                    </div>
+                </div>
+                <div class="timeline__item anim">
+                    <div class="timeline__dot"></div>
+                    <div class="timeline__year">—</div>
+                    <div class="timeline__title" data-i18n="story_5_title">Lá»… Vu Quy</div>
+                    <div class="timeline__desc" data-i18n="story_5_desc">Lá»… vu quy áº¥m cÃºng Ä‘Ã£ Ä‘Æ°á»£c tá»• chá»©c táº¡i nhÃ  gÃ¡i á»Ÿ VÄ©nh Long...</div>
+                </div>
+                <div class="timeline__item anim">
+                    <div class="timeline__dot"></div>
+                    <div class="timeline__year">—</div>
+                    <div class="timeline__title" data-i18n="story_6_title">Lá»… ThÃ nh HÃ´n ðŸ’’</div>
+                    <div class="timeline__desc" data-i18n="story_6_desc">HÃ nh trÃ¬nh má»›i chÃ­nh thá»©c báº¯t Ä‘áº§u...</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 6: ALBUM -->
+        <section class="section album" data-section="album">
+            <div class="section__title anim" data-i18n="album_title">Album áº¢nh CÆ°á»›i</div>
+            <div class="album__grid">
+                <div class="album__item anim anim--scale" data-album="0">
+                    <img src="images/placeholder.svg?v=1" alt="áº¢nh cÆ°á»›i 1" loading="lazy">
+                </div>
+                <div class="album__item anim anim--scale" data-album="1">
+                    <img src="images/placeholder.svg?v=1" alt="áº¢nh cÆ°á»›i 2" loading="lazy">
+                </div>
+                <div class="album__item album__item--wide anim anim--scale" data-album="2">
+                    <img src="images/placeholder.svg?v=1" alt="áº¢nh cÆ°á»›i 3" loading="lazy">
+                </div>
+                <div class="album__item anim anim--scale" data-album="4">
+                    <img src="images/placeholder.svg?v=1" alt="áº¢nh cÆ°á»›i 4" loading="lazy">
+                </div>
+                <div class="album__item anim anim--scale" data-album="5">
+                    <img src="images/placeholder.svg?v=1" alt="áº¢nh cÆ°á»›i 5" loading="lazy">
+                </div>
+                <div class="album__item album__item--wide anim anim--scale" data-album="5">
+                    <img src="images/placeholder.svg?v=1" alt="áº¢nh cÆ°á»›i 6" loading="lazy">
+                </div>
+                <div class="album__item anim anim--scale" data-album="5">
+                    <img src="images/placeholder.svg?v=1" alt="áº¢nh cÆ°á»›i 7" loading="lazy">
+                </div>
+                <div class="album__item anim anim--scale" data-album="5">
+                    <img src="images/placeholder.svg?v=1" alt="áº¢nh cÆ°á»›i 8" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+
+        <!-- SECTION 7: WISHES -->
+        <section class="section wishes" data-section="wishes">
+            <div class="wishes__list anim" id="wishesList">
+                <div class="wishes__subtitle" data-i18n="wishes_from_guests">Lá»i chÃºc tá»« khÃ¡ch má»i</div>
+            </div>
+            <div class="wishes__list anim">
+                <div class="wishes__subtitle" data-i18n="wishes_send">Gá»­i lá»i chÃºc</div>
+            </div>
+            <div class="wishes__form anim">
+                <div class="wishes__field">
+                    <label class="wishes__label" data-i18n="wishes_name_label">ðŸ§‘ TÃªn cá»§a báº¡n</label>
+                    <input type="text" class="wishes__input" id="wishName" data-i18n-placeholder="wishes_name_placeholder" placeholder="Nháº­p tÃªn cá»§a báº¡n" maxlength="50">
+                </div>
+                <div class="wishes__field">
+                    <label class="wishes__label" data-i18n="wishes_msg_label">ðŸ’¬ Lá»i chÃºc</label>
+                    <textarea class="wishes__textarea" id="wishMsg" data-i18n-placeholder="wishes_msg_placeholder" placeholder="Gá»­i lá»i chÃºc Ä‘áº¿n cÃ´ dÃ¢u chÃº rá»ƒ..." maxlength="500"></textarea>
+                </div>
+                <button class="wishes__submit" id="wishSubmit" data-i18n="wishes_submit">ðŸ’ Gá»­i lá»i chÃºc</button>
+            </div>
+            <div class="wishes__success" id="wishSuccess">
+                <p data-i18n="wishes_thanks">Cáº£m Æ¡n lá»i chÃºc cá»§a báº¡n! ðŸ’</p>
+                <button class="rsvp__change" id="wishChange" data-i18n="wishes_change">Thay Ä‘á»•i lá»i chÃºc</button>
+            </div>
+        </section>
+
+        <!-- SECTION 9: RSVP -->
+        <section class="section rsvp" data-section="rsvp">
+            <div class="section__title anim" data-i18n="rsvp_title">XÃ¡c nháº­n tham dá»±</div>
+
+            <div class="rsvp__form anim" id="rsvpForm">
+                <div class="rsvp__field">
+                    <label class="rsvp__label" data-i18n="rsvp_name_label">ðŸ§‘ Há» vÃ  tÃªn</label>
+                    <input type="text" class="rsvp__input" id="rsvpName" data-i18n-placeholder="rsvp_name_placeholder" placeholder="Nháº­p há» vÃ  tÃªn" maxlength="50">
+                </div>
+                <div class="rsvp__field">
+                    <label class="rsvp__label" data-i18n="rsvp_phone_label">ðŸ“± Sá»‘ Ä‘iá»‡n thoáº¡i</label>
+                    <input type="tel" class="rsvp__input" id="rsvpPhone" data-i18n-placeholder="rsvp_phone_placeholder" placeholder="Nháº­p sá»‘ Ä‘iá»‡n thoáº¡i" maxlength="15">
+                </div>
+                <div class="rsvp__field">
+                    <label class="rsvp__label" data-i18n="rsvp_count_label">ðŸ‘¥ Sá»‘ ngÆ°á»i tham dá»±</label>
+                    <div class="rsvp__counter">
+                        <button class="rsvp__counter-btn" id="rsvpMinus" aria-label="Giáº£m">âˆ’</button>
+                        <span class="rsvp__counter-val" id="rsvpCount">1</span>
+                        <button class="rsvp__counter-btn" id="rsvpPlus" aria-label="TÄƒng">+</button>
+                    </div>
+                </div>
+                <div class="rsvp__field">
+                    <label class="rsvp__label" data-i18n="rsvp_attend_label">ðŸ½ï¸ QuÃ½ khÃ¡ch sáº½ tham dá»±?</label>
+                    <div class="rsvp__radio-group" id="rsvpRadios">
+                        <label class="rsvp__radio selected" data-value="yes">
+                            <input type="radio" name="attend" value="yes" checked>
+                            <span class="rsvp__radio-check"></span>
+                            <span data-i18n="rsvp_yes">CÃ³, tÃ´i sáº½ Ä‘áº¿n</span>
+                        </label>
+                        <label class="rsvp__radio" data-value="no">
+                            <input type="radio" name="attend" value="no">
+                            <span class="rsvp__radio-check"></span>
+                            <span data-i18n="rsvp_no">Ráº¥t tiáº¿c, tÃ´i khÃ´ng thá»ƒ</span>
+                        </label>
+                    </div>
+                </div>
+                <button class="rsvp__submit" id="rsvpSubmit" data-i18n="rsvp_submit">âœ… XÃ¡c nháº­n</button>
+            </div>
+
+            <div class="rsvp__success" id="rsvpSuccess">
+                <h3 data-i18n="rsvp_thanks_title">Cáº£m Æ¡n quÃ½ khÃ¡ch!</h3>
+                <p data-i18n="rsvp_thanks_msg">ChÃºng tÃ´i ráº¥t vui khi nháº­n Ä‘Æ°á»£c xÃ¡c nháº­n cá»§a quÃ½ khÃ¡ch. Háº¹n gáº·p báº¡n táº¡i buá»•i tiá»‡c!</p>
+                <button class="rsvp__change" id="rsvpChange" data-i18n="rsvp_change">Thay Ä‘á»•i xÃ¡c nháº­n</button>
+            </div>
+        </section>
+
+        <!-- SECTION 10: FOOTER -->
+        <footer class="footer" data-section="footer">
+            <div class="footer__heart">â¤</div>
+            <div class="footer__names">KhÃ¡nh ToÃ n & KhÃ¡nh Há»“ng</div>
+            <div class="footer__date">Ngày cưới sẽ cập nhật</div>
+        </footer>
+
+    </div><!-- end main-content -->
+
+    <!-- Language Select -->
+    <div class="lang-select" id="langSelect">
+        <button class="lang-select__btn" id="langSelectBtn" aria-label="Switch language" aria-haspopup="true" aria-expanded="false">ðŸ‡»ðŸ‡³</button>
+        <div class="lang-select__menu" id="langSelectMenu" role="menu">
+            <button class="lang-select__option" data-lang="vi" role="menuitem">ðŸ‡»ðŸ‡³</button>
+            <button class="lang-select__option" data-lang="en" role="menuitem">ðŸ‡ºðŸ‡¸</button>
+            <button class="lang-select__option" data-lang="zh" role="menuitem">ðŸ‡¨ðŸ‡³</button>
+        </div>
+    </div>
+    <!-- Floating Music Button -->
+    <button class="music-btn" id="musicBtn" aria-label="Báº­t/táº¯t nháº¡c">â™ª</button>
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTop" aria-label="LÃªn Ä‘áº§u trang">â†‘</button>
+</div><!-- end phone-frame -->
+
+<!-- Floating Elements -->
+<!-- Lightbox Modal -->
+<div class="lightbox" id="lightbox">
+    <button class="lightbox__close" id="lightboxClose" aria-label="ÄÃ³ng">âœ•</button>
+    <button class="lightbox__nav lightbox__nav--prev" id="lightboxPrev" aria-label="áº¢nh trÆ°á»›c">â€¹</button>
+    <div class="lightbox__content" id="lightboxContent">
+        <svg viewBox="0 0 60 60">
+            <path d="M30 15 L35 25 L45 27 L37 35 L39 45 L30 40 L21 45 L23 35 L15 27 L25 25Z" fill="rgba(212,175,55,0.3)"/>
+        </svg>
+    </div>
+    <button class="lightbox__nav lightbox__nav--next" id="lightboxNext" aria-label="áº¢nh tiáº¿p">â€º</button>
+</div>
+
+<!-- RSVP Popup Dialog -->
+<div class="rsvp-popup" id="rsvpPopup" role="dialog" aria-modal="true" aria-labelledby="rsvpPopupTitle" aria-hidden="true">
+    <div class="rsvp-popup__backdrop" id="rsvpPopupBackdrop"></div>
+    <div class="rsvp-popup__dialog" role="document">
+        <button class="rsvp-popup__close" id="rsvpPopupClose" aria-label="ÄÃ³ng">âœ•</button>
+        <div class="rsvp-popup__icon">ðŸ’Œ</div>
+        <h3 class="rsvp-popup__title" id="rsvpPopupTitle" data-i18n="rsvp_popup_title">QuÃ½ khÃ¡ch sáº½ tham dá»±?</h3>
+        <p class="rsvp-popup__message" data-i18n="rsvp_popup_msg">HÃ£y cho chÃºng tÃ´i biáº¿t báº¡n cÃ³ thá»ƒ Ä‘áº¿n chung vui cÃ¹ng chÃºng tÃ´i khÃ´ng nhÃ©!</p>
+        <div class="rsvp-popup__actions">
+            <button class="rsvp-popup__btn rsvp-popup__btn--yes" id="rsvpPopupYes" data-i18n="rsvp_yes">CÃ³, tÃ´i sáº½ Ä‘áº¿n</button>
+            <button class="rsvp-popup__btn rsvp-popup__btn--no" id="rsvpPopupNo" data-i18n="rsvp_no">Ráº¥t tiáº¿c, tÃ´i khÃ´ng thá»ƒ</button>
+        </div>
+        <button class="rsvp-popup__later" id="rsvpPopupLater" data-i18n="rsvp_popup_later">Äá»ƒ sau</button>
+    </div>
+</div>
+
+<script src="script.js?v=25"></script>
+</body>
+</html>
