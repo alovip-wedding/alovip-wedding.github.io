@@ -36,33 +36,33 @@
             vi: {
                 // Cover
                 cover_title: 'Thư mời cưới',
-                cover_date: 'Ngày cưới sẽ cập nhật',
+                cover_date: '08.01.2027',
                 cover_invite_label: '── Thân Mời ──',
                 cover_guest_default: 'Quý khách',
                 cover_open_btn: '💌 Mở Thiệp',
                 // Hero
                 hero_invite: 'Trân trọng kính mời',
-                hero_subtitle: 'đến dự buổi tiệc chung vui nhân ngày thành hôn của chúng tôi',
+                hero_subtitle: 'Đến dự buổi tiệc rượu chung vui cùng gia đình chúng tôi.',
                 // Couple
                 couple_title: 'Chú Rể & Cô Dâu',
                 couple_groom: '🤵 Chú Rể',
                 couple_bride: '👰 Cô Dâu',
-                couple_groom_father: 'Gia đình chú rể',
+                couple_groom_father: 'Quý nam',
                 couple_groom_mother: 'Thông tin sẽ cập nhật',
                 couple_groom_addr: 'Địa chỉ sẽ cập nhật',
-                couple_bride_mother: 'Gia đình cô dâu',
+                couple_bride_mother: 'Út nữ',
                 couple_bride_addr: 'Địa chỉ sẽ cập nhật',
                 // Events
                 events_title: 'Sự Kiện Cưới',
-                event_thanhhon: 'Lễ Thành Hôn',
-                event_thanhhon_date: 'Ngày cưới sẽ cập nhật',
-                event_thanhhon_ruocdau: 'Thời gian rước dâu sẽ cập nhật',
-                event_thanhhon_lamle: 'Thời gian làm lễ sẽ cập nhật',
-                event_thanhhon_donkhach: 'Thời gian đón khách sẽ cập nhật',
-                event_thanhhon_place: 'Địa điểm tổ chức sẽ cập nhật',
-                event_map: '🗺️ Xem bản đồ',
+                event_thanhhon: 'TIỆC BÁO HỶ',
+                event_thanhhon_date: 'Thứ Sáu, ngày 08 tháng 01 năm 2027',
+                event_thanhhon_ruocdau: 'Nhằm ngày 01 tháng 12 năm Bính Ngọ',
+                event_thanhhon_lamle: 'Đón khách: 18 giờ 00',
+                event_thanhhon_donkhach: 'Khai tiệc: 19 giờ 00',
+                event_thanhhon_place: 'The Chateau Hương Phố — Sảnh C, Lầu 2 · A12 Phan Văn Trị, phường Hạnh Thông, Thành phố Hồ Chí Minh',
+                event_map: '🗺️ Xem Google Maps',
                 // Countdown
-                countdown_title: 'Đếm ngược đến ngày chung đôi',
+                countdown_title: 'Đếm ngược đến Tiệc Báo Hỷ',
                 countdown_days: 'Ngày',
                 countdown_hours: 'Giờ',
                 countdown_mins: 'Phút',
@@ -135,33 +135,33 @@
             zh: {
                 // Cover
                 cover_title: '婚礼邀请函',
-                cover_date: '日期待更新',
+                cover_date: '2027年1月8日',
                 cover_invite_label: '── 诚挚邀请 ──',
                 cover_guest_default: '尊贵的宾客',
                 cover_open_btn: '💌 打开请柬',
                 // Hero
                 hero_invite: '诚挚邀请',
-                hero_subtitle: '参加我们的婚礼宴会，共同见证我们的幸福时刻',
+                hero_subtitle: '诚邀您莅临喜宴，与我们的家人一同分享喜悦。',
                 // Couple
                 couple_title: '新郎 & 新娘',
                 couple_groom: '🤵 新郎',
                 couple_bride: '👰 新娘',
-                couple_groom_father: '父亲：<strong>Thông tin sẽ cập nhật</strong>',
+                couple_groom_father: '贵男',
                 couple_groom_mother: '母亲：<strong>Thông tin sẽ cập nhật</strong>',
                 couple_groom_addr: '广义省，阮严社，新山',
-                couple_bride_mother: '母亲：<strong>Thông tin sẽ cập nhật</strong>',
+                couple_bride_mother: '幼女',
                 couple_bride_addr: '永隆市，隆德坊，隆平区',
                 // Events
                 events_title: '婚礼活动',
-                event_thanhhon: '结婚典礼',
-                event_thanhhon_date: '日期待更新',
-                event_thanhhon_ruocdau: '迎亲：上午 7:00',
-                event_thanhhon_lamle: '婚礼仪式：上午 8:00',
-                event_thanhhon_donkhach: '恭候宾客：上午 8:30 起',
-                event_thanhhon_place: '新郎家 — 广义省阮严社新山村',
-                event_map: '🗺️ 查看地图',
+                event_thanhhon: '婚宴',
+                event_thanhhon_date: '2027年1月8日，星期五',
+                event_thanhhon_ruocdau: '农历丙午年十二月初一',
+                event_thanhhon_lamle: '迎宾：18:00',
+                event_thanhhon_donkhach: '开席：19:00',
+                event_thanhhon_place: 'The Chateau Hương Phố — C厅，2楼 · A12 Phan Văn Trị, Hạnh Thông, Hồ Chí Minh City',
+                event_map: '🗺️ Google 地图',
                 // Countdown
-                countdown_title: '婚礼倒计时',
+                countdown_title: '婚宴倒计时',
                 countdown_days: '天',
                 countdown_hours: '时',
                 countdown_mins: '分',
@@ -234,33 +234,33 @@
             en: {
                 // Cover
                 cover_title: 'Wedding Invitation',
-                cover_date: 'Wedding date to be updated',
+                cover_date: 'January 8, 2027',
                 cover_invite_label: '── Cordially Invite ──',
                 cover_guest_default: 'Dear Guest',
                 cover_open_btn: '💌 Open Invitation',
                 // Hero
                 hero_invite: 'We cordially invite',
-                hero_subtitle: 'to share in the joy of our wedding celebration',
+                hero_subtitle: 'to join our families for a joyful wedding reception.',
                 // Couple
                 couple_title: 'Groom & Bride',
                 couple_groom: '🤵 Groom',
                 couple_bride: '👰 Bride',
-                couple_groom_father: 'Father: <strong>Thông tin sẽ cập nhật</strong>',
+                couple_groom_father: 'Son',
                 couple_groom_mother: 'Mother: <strong>Thông tin sẽ cập nhật</strong>',
                 couple_groom_addr: 'Location to be updated',
-                couple_bride_mother: 'Mother: <strong>Thông tin sẽ cập nhật</strong>',
+                couple_bride_mother: 'Youngest daughter',
                 couple_bride_addr: 'Location to be updated',
                 // Events
                 events_title: 'Wedding Events',
-                event_thanhhon: 'Wedding Ceremony',
-                event_thanhhon_date: 'Wedding date to be updated',
-                event_thanhhon_ruocdau: 'Bridal procession: 7:00 AM',
-                event_thanhhon_lamle: 'Ceremony: 8:00 AM',
-                event_thanhhon_donkhach: 'Guest reception: from 8:30 AM',
-                event_thanhhon_place: 'Groom\'s home — Location to be updated',
-                event_map: '🗺️ View map',
+                event_thanhhon: 'WEDDING RECEPTION',
+                event_thanhhon_date: 'Friday, January 8, 2027',
+                event_thanhhon_ruocdau: 'Lunar date: 1st day of the 12th lunar month, Bính Ngọ year',
+                event_thanhhon_lamle: 'Guest reception: 6:00 PM',
+                event_thanhhon_donkhach: 'Dinner begins: 7:00 PM',
+                event_thanhhon_place: 'The Chateau Hương Phố — Hall C, 2nd Floor · A12 Phan Văn Trị, Hạnh Thông Ward, Ho Chi Minh City',
+                event_map: '🗺️ View on Google Maps',
                 // Countdown
-                countdown_title: 'Counting down to our big day',
+                countdown_title: 'Counting down to our wedding reception',
                 countdown_days: 'Days',
                 countdown_hours: 'Hours',
                 countdown_mins: 'Minutes',
@@ -578,7 +578,7 @@
         }
 
         /* ----- Data ----- */
-        const WEDDING_DATE = null;
+        const WEDDING_DATE = new Date('2027-01-08T18:00:00+07:00');
         const SAMPLE_WISHES = [];
 
         /* ----- DOM refs ----- */
