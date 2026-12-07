@@ -1,9 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="L and T wedding monogram">
-<defs><linearGradient id="wine" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#86251e"/><stop offset="1" stop-color="#581311"/></linearGradient><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0be"/><stop offset=".56" stop-color="#edce86"/><stop offset="1" stop-color="#c99a4d"/></linearGradient></defs>
-<rect x="1" y="1" width="126" height="126" rx="22" fill="url(#wine)"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="LT wedding monogram">
+<defs>
+ <linearGradient id="wine" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#84271f"/><stop offset="1" stop-color="#531211"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#fff2c7"/><stop offset=".55" stop-color="#edce86"/><stop offset="1" stop-color="#d6a857"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="126" height="126" rx="23" fill="url(#wine)"/>
 <g fill="url(#gold)">
-<path d="M49 20H112L114 38H109C106 28 103 25 90 25H87V86C87 94 90 97 101 97V102H62V97C73 97 76 94 76 86V25H73C60 25 56 28 54 38H49Z"/>
-<path d="M15 30H48V35C38 35 35 38 35 46V91C35 98 38 101 45 101H53C64 101 69 95 72 85H77L72 108H15V103C24 103 26 99 26 91V46C26 38 23 35 15 35Z"/>
+ <path d="M46 32C54 17 70 15 86 19C101 23 112 23 119 13C119 25 112 32 102 33C89 35 81 28 69 27C60 26 52 28 46 34Z"/>
+ <path d="M86 26C84 42 76 61 65 80C58 92 58 99 63 101C69 104 77 98 82 90C80 102 70 113 60 109C47 105 49 92 57 77C67 58 74 41 77 28Z"/>
+ <path d="M15 46C18 32 28 19 41 18C53 17 59 25 52 39C47 51 37 66 29 82C24 91 28 97 37 96C50 94 65 85 81 85C96 85 109 91 113 101C104 94 94 93 84 94C68 96 54 107 36 107C20 107 13 97 20 81C26 67 39 46 44 33C48 23 41 22 34 26C26 30 22 38 20 46Z"/>
 </g>
-<path d="M65 57C65 49 54 48 52 55C49 64 65 74 71 81M60 62C51 66 46 70 48 76C51 85 62 84 68 75L72 66" fill="none" stroke="#f8dca0" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
