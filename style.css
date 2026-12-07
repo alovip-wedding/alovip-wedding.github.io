@@ -1247,6 +1247,144 @@
             text-decoration: underline;
         }
 
+
+
+        /* ===== INLINE WEDDING GIFT / QR ===== */
+        .wedding-gift {
+            position: relative;
+            isolation: isolate;
+            width: 100%;
+            max-width: 380px;
+            margin-top: 20px;
+            padding: 22px 18px;
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) 1px minmax(116px, 142px);
+            gap: 16px;
+            align-items: center;
+            overflow: hidden;
+            background: linear-gradient(145deg, #fffdfb 0%, #fff7f4 100%);
+            border: 1px solid rgba(184, 92, 74, 0.20);
+            border-radius: 22px;
+            box-shadow: 0 10px 30px rgba(91, 28, 25, 0.07);
+        }
+
+        .wedding-gift::before {
+            content: '✿';
+            position: absolute;
+            left: 14px;
+            bottom: 4px;
+            z-index: -1;
+            font-size: 62px;
+            line-height: 1;
+            color: rgba(238, 170, 171, 0.20);
+            transform: rotate(-18deg);
+            pointer-events: none;
+        }
+
+        .wedding-gift__copy {
+            min-width: 0;
+            text-align: center;
+        }
+
+        .wedding-gift__ornament {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 8px;
+            color: var(--gold);
+        }
+
+        .wedding-gift__ornament span {
+            width: 28px;
+            height: 1px;
+            background: var(--gold);
+            opacity: 0.9;
+        }
+
+        .wedding-gift__ornament b {
+            font-size: 24px;
+            font-weight: 400;
+            line-height: 1;
+        }
+
+        .wedding-gift__title {
+            margin: 0 0 8px;
+            font-family: 'Playfair Display', serif;
+            font-size: 24px;
+            font-weight: 600;
+            color: var(--red-dark);
+            letter-spacing: 0.2px;
+        }
+
+        .wedding-gift__note {
+            margin: 0 auto;
+            max-width: 190px;
+            color: var(--text-mid);
+            font-family: 'Playfair Display', serif;
+            font-size: 13px;
+            font-style: italic;
+            line-height: 1.55;
+        }
+
+        .wedding-gift__divider {
+            width: 1px;
+            align-self: stretch;
+            min-height: 126px;
+            background: linear-gradient(180deg, transparent, rgba(184, 92, 74, 0.18), transparent);
+        }
+
+        .wedding-gift__qr {
+            display: block;
+            width: 100%;
+            max-width: 142px;
+            justify-self: end;
+            padding: 8px;
+            background: #fff;
+            border: 1px solid rgba(184, 92, 74, 0.28);
+            border-radius: 15px;
+            box-shadow: 0 6px 18px rgba(91, 28, 25, 0.08);
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .wedding-gift__qr:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 9px 24px rgba(91, 28, 25, 0.13);
+        }
+
+        .wedding-gift__qr img {
+            display: block;
+            width: 100%;
+            aspect-ratio: 1 / 1;
+            object-fit: contain;
+            border-radius: 8px;
+        }
+
+        @media (max-width: 360px) {
+            .wedding-gift {
+                grid-template-columns: minmax(0, 1fr) 1px 112px;
+                gap: 12px;
+                padding: 18px 14px;
+            }
+
+            .wedding-gift__ornament span {
+                width: 20px;
+            }
+
+            .wedding-gift__title {
+                font-size: 21px;
+            }
+
+            .wedding-gift__note {
+                font-size: 12px;
+            }
+
+            .wedding-gift__qr {
+                padding: 6px;
+                border-radius: 12px;
+            }
+        }
+
         /* ===== SECTION 8: QR / BANK ===== */
         .banking {
             background: linear-gradient(180deg, var(--cream), var(--rose))
