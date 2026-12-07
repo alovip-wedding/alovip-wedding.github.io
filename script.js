@@ -638,7 +638,7 @@
         /* ============================================================
    0. MUSIC PLAYER (must be before openEnvelope)
    ============================================================ */
-        const bgMusic = new Audio('music/cuoithoi.mp3');
+        const bgMusic = new Audio('music/forever-and-ever-and-always.mp3');
         bgMusic.loop = true;
         bgMusic.volume = 0.5;
         let isPlaying = false;
