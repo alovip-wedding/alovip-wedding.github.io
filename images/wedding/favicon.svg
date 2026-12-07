@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="L and T wedding monogram">
+<defs><linearGradient id="wine" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#86251e"/><stop offset="1" stop-color="#581311"/></linearGradient><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0be"/><stop offset=".56" stop-color="#edce86"/><stop offset="1" stop-color="#c99a4d"/></linearGradient></defs>
+<rect x="1" y="1" width="126" height="126" rx="22" fill="url(#wine)"/>
+<g fill="url(#gold)">
+<path d="M49 20H112L114 38H109C106 28 103 25 90 25H87V86C87 94 90 97 101 97V102H62V97C73 97 76 94 76 86V25H73C60 25 56 28 54 38H49Z"/>
+<path d="M15 30H48V35C38 35 35 38 35 46V91C35 98 38 101 45 101H53C64 101 69 95 72 85H77L72 108H15V103C24 103 26 99 26 91V46C26 38 23 35 15 35Z"/>
+</g>
+<path d="M65 57C65 49 54 48 52 55C49 64 65 74 71 81M60 62C51 66 46 70 48 76C51 85 62 84 68 75L72 66" fill="none" stroke="#f8dca0" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
