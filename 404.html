@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Hữu Lập & Bích Tiên</title>
+    <meta name="description" content="Thiệp cưới Hữu Lập & Bích Tiên">
+    <meta property="og:title" content="Hữu Lập & Bích Tiên - Thiệp Cưới">
+    <meta property="og:description" content="Trân trọng kính mời bạn đến dự tiệc cưới của chúng tôi">
+    <meta name="theme-color" content="#8B0000">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Dancing+Script:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=27">
+</head>
+<body>
+
+<!-- Scroll Progress -->
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- Confetti Canvas -->
+<canvas class="confetti-canvas" id="confettiCanvas"></canvas>
+
+<!-- Falling Petals -->
+<div class="petals-container" id="petalsContainer"></div>
+
+<!-- Toast Notification -->
+<div class="toast" id="toast"></div>
+
+<!-- Phone Frame Wrapper -->
+<div class="phone-frame" id="phoneFrame">
+
+    <!-- ==================== COVER ==================== -->
+    <section class="cover" id="cover">
+        <canvas class="particles-canvas" id="particlesCanvas"></canvas>
+
+        <!-- Corner Ornaments -->
+        <div class="ornament ornament--tl">
+            <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M10 10 Q10 60 60 60 Q10 60 10 110" stroke="rgba(212,175,55,0.5)" stroke-width="1.5" fill="none"/>
+                <path d="M5 5 Q5 40 40 40" stroke="rgba(212,175,55,0.4)" stroke-width="1" fill="none"/>
+                <circle cx="10" cy="10" r="3" fill="rgba(212,175,55,0.5)"/>
+                <path d="M20 15 Q30 20 25 35 Q20 20 15 25Z" fill="rgba(212,175,55,0.15)"/>
+                <path d="M15 20 Q25 25 22 38 Q18 25 12 28Z" fill="rgba(212,175,55,0.1)"/>
+                <path d="M30 10 Q35 18 30 28 Q25 18 30 10Z" fill="rgba(212,175,55,0.12)"/>
+                <circle cx="40" cy="12" r="1.5" fill="rgba(212,175,55,0.3)"/>
+                <circle cx="12" cy="42" r="1.5" fill="rgba(212,175,55,0.3)"/>
+            </svg>
+        </div>
+        <div class="ornament ornament--tr">
+            <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M10 10 Q10 60 60 60 Q10 60 10 110" stroke="rgba(212,175,55,0.5)" stroke-width="1.5" fill="none"/>
+                <path d="M5 5 Q5 40 40 40" stroke="rgba(212,175,55,0.4)" stroke-width="1" fill="none"/>
+                <circle cx="10" cy="10" r="3" fill="rgba(212,175,55,0.5)"/>
+                <path d="M20 15 Q30 20 25 35 Q20 20 15 25Z" fill="rgba(212,175,55,0.15)"/>
+                <path d="M15 20 Q25 25 22 38 Q18 25 12 28Z" fill="rgba(212,175,55,0.1)"/>
+                <path d="M30 10 Q35 18 30 28 Q25 18 30 10Z" fill="rgba(212,175,55,0.12)"/>
+                <circle cx="40" cy="12" r="1.5" fill="rgba(212,175,55,0.3)"/>
+                <circle cx="12" cy="42" r="1.5" fill="rgba(212,175,55,0.3)"/>
+            </svg>
+        </div>
+        <div class="ornament ornament--bl">
+            <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M10 10 Q10 60 60 60 Q10 60 10 110" stroke="rgba(212,175,55,0.5)" stroke-width="1.5" fill="none"/>
+                <path d="M5 5 Q5 40 40 40" stroke="rgba(212,175,55,0.4)" stroke-width="1" fill="none"/>
+                <circle cx="10" cy="10" r="3" fill="rgba(212,175,55,0.5)"/>
+                <path d="M20 15 Q30 20 25 35 Q20 20 15 25Z" fill="rgba(212,175,55,0.15)"/>
+            </svg>
+        </div>
+        <div class="ornament ornament--br">
+            <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M10 10 Q10 60 60 60 Q10 60 10 110" stroke="rgba(212,175,55,0.5)" stroke-width="1.5" fill="none"/>
+                <path d="M5 5 Q5 40 40 40" stroke="rgba(212,175,55,0.4)" stroke-width="1" fill="none"/>
+                <circle cx="10" cy="10" r="3" fill="rgba(212,175,55,0.5)"/>
+                <path d="M20 15 Q30 20 25 35 Q20 20 15 25Z" fill="rgba(212,175,55,0.15)"/>
+            </svg>
+        </div>
+
+        <!-- Cover Content -->
+        <div class="cover__content">
+            <!-- Couple Image -->
+            <div class="cover__chibi">
+                <img src="images/wedding/cover.jpg?v=27" alt="Hữu Lập & Bích Tiên">
+            </div>
+
+            <div class="cover__names" data-i18n="cover_title">Thư mời cưới</div>
+            <div class="cover__heart"><span>Hữu Lập ❦ Bích Tiên</span></div>
+            <div class="cover__date" data-i18n="cover_date">Ngày cưới sẽ cập nhật</div>
+            <p class="guest-invite-label" data-i18n="cover_invite_label">── Thân Mời ──</p>
+            <h2 id="guest-title-name" class="guest-name-display" data-i18n="cover_guest_default">Quý khách</h2>
+            <img id="guest-photo" class="guest-photo hidden" src="" alt="Khách mời"
+                 onerror="this.classList.add('hidden')">
+            <button class="cover__btn" id="openBtn" aria-label="Mở thiệp">
+                <span data-i18n="cover_open_btn">💌 Mở Thiệp</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- ==================== MAIN CONTENT ==================== -->
+    <div class="main-content" id="mainContent">
+
+        <!-- SECTION 1: HERO INVITATION -->
+        <section class="section section--full hero" data-section="invitation">
+            <div class="hero__kinhMoi anim" data-i18n="hero_invite">Trân trọng kính mời</div>
+            <h2 id="invite-guest-name" class="guest-name-display anim" data-i18n="cover_guest_default">Quý khách</h2>
+            <p class="hero__subtitle anim" data-i18n="hero_subtitle">đến dự buổi tiệc chung vui nhân ngày thành hôn của chúng tôi</p>
+            <div class="hero__chibi anim anim--scale">
+                <img src="images/wedding/hero.jpg?v=27" alt="Hữu Lập & Bích Tiên">
+            </div>
+            <div class="hero__names anim">
+                Hữu Lập
+                <span class="hero__amp">&</span>
+                Bích Tiên
+            </div>
+            <div class="hero__ornament anim">❧</div>
+        </section>
+
+        <!-- SECTION 2: BRIDE & GROOM -->
+        <section class="section couple" data-section="couple">
+            <div class="section__title anim" data-i18n="couple_title">Chú Rể & Cô Dâu</div>
+
+            <div class="couple__card anim anim--left">
+                <div class="couple__role" data-i18n="couple_groom">🤵 Chú Rể</div>
+                <div class="couple__avatar">
+                    <img src="images/wedding/groom.jpg?v=27" alt="Chú rể - Hữu Lập">
+                </div>
+                <div class="couple__name">Hữu Lập</div>
+                <div class="couple__info">
+                    <span data-i18n="couple_groom_father">Gia đình chú rể</span>
+                    <span data-i18n="couple_groom_mother">Thông tin sẽ cập nhật</span>
+                    <span style="margin-top:4px;font-size:13px;opacity:0.8" data-i18n="couple_groom_addr">Địa chỉ sẽ cập nhật</span>
+                </div>
+            </div>
+
+            <div class="couple__hearts anim">❤ & ❤</div>
+
+            <div class="couple__card anim anim--right">
+                <div class="couple__role" data-i18n="couple_bride">👰 Cô Dâu</div>
+                <div class="couple__avatar">
+                    <img src="images/wedding/bride.jpg?v=27" alt="Cô dâu - Bích Tiên">
+                </div>
+                <div class="couple__name">Bích Tiên</div>
+                <div class="couple__info">
+                    <span data-i18n="couple_bride_mother">Gia đình cô dâu</span>
+                    <span style="margin-top:4px;font-size:13px;opacity:0.8" data-i18n="couple_bride_addr">Địa chỉ sẽ cập nhật</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: EVENTS -->
+        <section class="section events" data-section="events">
+            <div class="section__title anim" data-i18n="events_title">Sự Kiện Cưới</div>
+
+            <div class="event-card anim">
+                <div class="event-card__type"><span>💒</span><span data-i18n="event_thanhhon">Lễ Thành Hôn</span></div>
+                <div class="event-card__detail"><span>📅</span><span data-i18n="event_thanhhon_date">Ngày cưới sẽ cập nhật</span></div>
+                <div class="event-card__detail"><span>🚗</span><span data-i18n="event_thanhhon_ruocdau">Thời gian rước dâu sẽ cập nhật</span></div>
+                <div class="event-card__detail"><span>💍</span><span data-i18n="event_thanhhon_lamle">Thời gian làm lễ sẽ cập nhật</span></div>
+                <div class="event-card__detail"><span>🥂</span><span data-i18n="event_thanhhon_donkhach">Thời gian đón khách sẽ cập nhật</span></div>
+                <div class="event-card__detail"><span>📍</span><span data-i18n="event_thanhhon_place">Địa điểm tổ chức sẽ cập nhật</span></div>
+                <a href="#" target="_blank" rel="noopener" class="event-card__map" data-i18n="event_map">🗺️ Xem bản đồ</a>
+            </div>
+        </section>
+
+        <!-- SECTION 4: COUNTDOWN -->
+        <section class="section section--half countdown" data-section="countdown">
+            <div class="section__title anim" data-i18n="countdown_title">Đếm ngược đến ngày chung đôi</div>
+            <div class="countdown__boxes anim" id="countdownBoxes">
+                <div class="countdown__box">
+                    <div class="countdown__number" id="cdDays">--</div>
+                    <div class="countdown__label" data-i18n="countdown_days">Ngày</div>
+                </div>
+                <div class="countdown__box">
+                    <div class="countdown__number" id="cdHours">--</div>
+                    <div class="countdown__label" data-i18n="countdown_hours">Giờ</div>
+                </div>
+                <div class="countdown__box">
+                    <div class="countdown__number" id="cdMins">--</div>
+                    <div class="countdown__label" data-i18n="countdown_mins">Phút</div>
+                </div>
+                <div class="countdown__box">
+                    <div class="countdown__number" id="cdSecs">--</div>
+                    <div class="countdown__label" data-i18n="countdown_secs">Giây</div>
+                </div>
+            </div>
+            <div class="countdown__passed anim" id="countdownPassed" style="display:none" data-i18n="countdown_passed">
+                Chúng tôi đã thành vợ chồng! 💕
+            </div>
+        </section>
+
+        <!-- SECTION 5: LOVE STORY -->
+        <section class="section story" data-section="story">
+            <div class="section__title anim" data-i18n="story_title">Câu chuyện tình yêu</div>
+            <div class="timeline">
+                <div class="timeline__item anim">
+                    <div class="timeline__dot"></div>
+                    <div class="timeline__year">—</div>
+                    <div class="timeline__title" data-i18n="story_1_title">Cột mốc sẽ cập nhật</div>
+                    <div class="timeline__desc" data-i18n="story_1_desc">Nội dung sẽ cập nhật.</div>
+                    <div class="timeline__img">
+                        <img src="images/wedding/album-01.jpg?v=27" loading="lazy" alt="Ảnh kỷ niệm Hữu Lập và Bích Tiên">
+                    </div>
+
+                </div>
+                <div class="timeline__item anim">
+                    <div class="timeline__dot"></div>
+                    <div class="timeline__year">—</div>
+                    <div class="timeline__title" data-i18n="story_2_title">Cột mốc sẽ cập nhật</div>
+                    <div class="timeline__desc" data-i18n="story_2_desc">Nội dung sẽ cập nhật.</div>
+                    <div class="timeline__img">
+                        <img src="images/wedding/album-02.jpg?v=27" loading="lazy" alt="Ảnh kỷ niệm Hữu Lập và Bích Tiên">
+                    </div>
+                </div>
+                <div class="timeline__item anim">
+                    <div class="timeline__dot"></div>
+                    <div class="timeline__year">—</div>
+                    <div class="timeline__title" data-i18n="story_3_title">Cột mốc sẽ cập nhật</div>
+                    <div class="timeline__desc" data-i18n="story_3_desc">Nội dung sẽ cập nhật.</div>
+                    <div class="timeline__img">
+                        <img src="images/wedding/album-04.jpg?v=27" loading="lazy" alt="Ảnh kỷ niệm Hữu Lập và Bích Tiên">
+                    </div>
+                </div>
+                <div class="timeline__item anim">
+                    <div class="timeline__dot"></div>
+                    <div class="timeline__year">—</div>
+                    <div class="timeline__title" data-i18n="story_4_title">Cột mốc sẽ cập nhật</div>
+                    <div class="timeline__desc" data-i18n="story_4_desc">Nội dung sẽ cập nhật.</div>
+                    <div class="timeline__img">
+                        <img src="images/wedding/album-08.jpg?v=27" loading="lazy" alt="Ảnh kỷ niệm Hữu Lập và Bích Tiên">
+                    </div>
+                </div>
+                <div class="timeline__item anim">
+                    <div class="timeline__dot"></div>
+                    <div class="timeline__year">—</div>
+                    <div class="timeline__title" data-i18n="story_5_title">Cột mốc sẽ cập nhật</div>
+                    <div class="timeline__desc" data-i18n="story_5_desc">Nội dung sẽ cập nhật.</div>
+                </div>
+                <div class="timeline__item anim">
+                    <div class="timeline__dot"></div>
+                    <div class="timeline__year">—</div>
+                    <div class="timeline__title" data-i18n="story_6_title">Cột mốc sẽ cập nhật</div>
+                    <div class="timeline__desc" data-i18n="story_6_desc">Nội dung sẽ cập nhật.</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 6: ALBUM -->
+        <section class="section album" data-section="album">
+            <div class="section__title anim" data-i18n="album_title">Album Ảnh Cưới</div>
+            <div class="album__grid">
+                <div class="album__item anim anim--scale" data-album="0">
+                    <img src="images/wedding/album-01.jpg?v=27" alt="Ảnh cưới Hữu Lập & Bích Tiên 1" loading="lazy">
+                </div>
+                <div class="album__item anim anim--scale" data-album="1">
+                    <img src="images/wedding/album-02.jpg?v=27" alt="Ảnh cưới Hữu Lập & Bích Tiên 2" loading="lazy">
+                </div>
+                <div class="album__item album__item--wide anim anim--scale" data-album="2">
+                    <img src="images/wedding/album-03.jpg?v=27" alt="Ảnh cưới Hữu Lập & Bích Tiên 3" loading="lazy">
+                </div>
+                <div class="album__item anim anim--scale" data-album="3">
+                    <img src="images/wedding/album-04.jpg?v=27" alt="Ảnh cưới Hữu Lập & Bích Tiên 4" loading="lazy">
+                </div>
+                <div class="album__item anim anim--scale" data-album="4">
+                    <img src="images/wedding/album-05.jpg?v=27" alt="Ảnh cưới Hữu Lập & Bích Tiên 5" loading="lazy">
+                </div>
+                <div class="album__item album__item--wide anim anim--scale" data-album="5">
+                    <img src="images/wedding/album-06.jpg?v=27" alt="Ảnh cưới Hữu Lập & Bích Tiên 6" loading="lazy">
+                </div>
+                <div class="album__item anim anim--scale" data-album="6">
+                    <img src="images/wedding/album-07.jpg?v=27" alt="Ảnh cưới Hữu Lập & Bích Tiên 7" loading="lazy">
+                </div>
+                <div class="album__item anim anim--scale" data-album="7">
+                    <img src="images/wedding/album-08.jpg?v=27" alt="Ảnh cưới Hữu Lập & Bích Tiên 8" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+
+        <!-- SECTION 7: WISHES -->
+        <section class="section wishes" data-section="wishes">
+            <div class="wishes__list anim" id="wishesList">
+                <div class="wishes__subtitle" data-i18n="wishes_from_guests">Lời chúc từ khách mời</div>
+            </div>
+            <div class="wishes__list anim">
+                <div class="wishes__subtitle" data-i18n="wishes_send">Gửi lời chúc</div>
+            </div>
+            <div class="wishes__form anim">
+                <div class="wishes__field">
+                    <label class="wishes__label" data-i18n="wishes_name_label">🧑 Tên của bạn</label>
+                    <input type="text" class="wishes__input" id="wishName" data-i18n-placeholder="wishes_name_placeholder" placeholder="Nhập tên của bạn" maxlength="50">
+                </div>
+                <div class="wishes__field">
+                    <label class="wishes__label" data-i18n="wishes_msg_label">💬 Lời chúc</label>
+                    <textarea class="wishes__textarea" id="wishMsg" data-i18n-placeholder="wishes_msg_placeholder" placeholder="Gửi lời chúc đến cô dâu chú rể..." maxlength="500"></textarea>
+                </div>
+                <button class="wishes__submit" id="wishSubmit" data-i18n="wishes_submit">💝 Gửi lời chúc</button>
+            </div>
+            <div class="wishes__success" id="wishSuccess">
+                <p data-i18n="wishes_thanks">Cảm ơn lời chúc của bạn! 💝</p>
+                <button class="rsvp__change" id="wishChange" data-i18n="wishes_change">Thay đổi lời chúc</button>
+            </div>
+        </section>
+
+        <!-- SECTION 9: RSVP -->
+        <section class="section rsvp" data-section="rsvp">
+            <div class="section__title anim" data-i18n="rsvp_title">Xác nhận tham dự</div>
+
+            <div class="rsvp__form anim" id="rsvpForm">
+                <div class="rsvp__field">
+                    <label class="rsvp__label" data-i18n="rsvp_name_label">🧑 Họ và tên</label>
+                    <input type="text" class="rsvp__input" id="rsvpName" data-i18n-placeholder="rsvp_name_placeholder" placeholder="Nhập họ và tên" maxlength="50">
+                </div>
+                <div class="rsvp__field">
+                    <label class="rsvp__label" data-i18n="rsvp_phone_label">📱 Số điện thoại</label>
+                    <input type="tel" class="rsvp__input" id="rsvpPhone" data-i18n-placeholder="rsvp_phone_placeholder" placeholder="Nhập số điện thoại" maxlength="15">
+                </div>
+                <div class="rsvp__field">
+                    <label class="rsvp__label" data-i18n="rsvp_count_label">👥 Số người tham dự</label>
+                    <div class="rsvp__counter">
+                        <button class="rsvp__counter-btn" id="rsvpMinus" aria-label="Giảm">−</button>
+                        <span class="rsvp__counter-val" id="rsvpCount">1</span>
+                        <button class="rsvp__counter-btn" id="rsvpPlus" aria-label="Tăng">+</button>
+                    </div>
+                </div>
+                <div class="rsvp__field">
+                    <label class="rsvp__label" data-i18n="rsvp_attend_label">🍽️ Quý khách sẽ tham dự?</label>
+                    <div class="rsvp__radio-group" id="rsvpRadios">
+                        <label class="rsvp__radio selected" data-value="yes">
+                            <input type="radio" name="attend" value="yes" checked>
+                            <span class="rsvp__radio-check"></span>
+                            <span data-i18n="rsvp_yes">Có, tôi sẽ đến</span>
+                        </label>
+                        <label class="rsvp__radio" data-value="no">
+                            <input type="radio" name="attend" value="no">
+                            <span class="rsvp__radio-check"></span>
+                            <span data-i18n="rsvp_no">Rất tiếc, tôi không thể</span>
+                        </label>
+                    </div>
+                </div>
+                <button class="rsvp__submit" id="rsvpSubmit" data-i18n="rsvp_submit">✅ Xác nhận</button>
+            </div>
+
+            <div class="rsvp__success" id="rsvpSuccess">
+                <h3 data-i18n="rsvp_thanks_title">Cảm ơn quý khách!</h3>
+                <p data-i18n="rsvp_thanks_msg">Chúng tôi rất vui khi nhận được xác nhận của quý khách. Hẹn gặp bạn tại buổi tiệc!</p>
+                <button class="rsvp__change" id="rsvpChange" data-i18n="rsvp_change">Thay đổi xác nhận</button>
+            </div>
+        </section>
+
+        <!-- SECTION 10: FOOTER -->
+        <footer class="footer" data-section="footer">
+            <div class="footer__heart">❤</div>
+            <div class="footer__names">Hữu Lập & Bích Tiên</div>
+            <div class="footer__date">Ngày cưới sẽ cập nhật</div>
+        </footer>
+
+    </div><!-- end main-content -->
+
+    <!-- Language Select -->
+    <div class="lang-select" id="langSelect">
+        <button class="lang-select__btn" id="langSelectBtn" aria-label="Switch language" aria-haspopup="true" aria-expanded="false">🇻🇳</button>
+        <div class="lang-select__menu" id="langSelectMenu" role="menu">
+            <button class="lang-select__option" data-lang="vi" role="menuitem">🇻🇳</button>
+            <button class="lang-select__option" data-lang="en" role="menuitem">🇺🇸</button>
+            <button class="lang-select__option" data-lang="zh" role="menuitem">🇨🇳</button>
+        </div>
+    </div>
+    <!-- Floating Music Button -->
+    <button class="music-btn" id="musicBtn" aria-label="Bật/tắt nhạc">♪</button>
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTop" aria-label="Lên đầu trang">↑</button>
+</div><!-- end phone-frame -->
+
+<!-- Floating Elements -->
+<!-- Lightbox Modal -->
+<div class="lightbox" id="lightbox">
+    <button class="lightbox__close" id="lightboxClose" aria-label="Đóng">✕</button>
+    <button class="lightbox__nav lightbox__nav--prev" id="lightboxPrev" aria-label="Ảnh trước">‹</button>
+    <div class="lightbox__content" id="lightboxContent">
+        <svg viewBox="0 0 60 60">
+            <path d="M30 15 L35 25 L45 27 L37 35 L39 45 L30 40 L21 45 L23 35 L15 27 L25 25Z" fill="rgba(212,175,55,0.3)"/>
+        </svg>
+    </div>
+    <button class="lightbox__nav lightbox__nav--next" id="lightboxNext" aria-label="Ảnh tiếp">›</button>
+</div>
+
+<!-- RSVP Popup Dialog -->
+<div class="rsvp-popup" id="rsvpPopup" role="dialog" aria-modal="true" aria-labelledby="rsvpPopupTitle" aria-hidden="true">
+    <div class="rsvp-popup__backdrop" id="rsvpPopupBackdrop"></div>
+    <div class="rsvp-popup__dialog" role="document">
+        <button class="rsvp-popup__close" id="rsvpPopupClose" aria-label="Đóng">✕</button>
+        <div class="rsvp-popup__icon">💌</div>
+        <h3 class="rsvp-popup__title" id="rsvpPopupTitle" data-i18n="rsvp_popup_title">Quý khách sẽ tham dự?</h3>
+        <p class="rsvp-popup__message" data-i18n="rsvp_popup_msg">Hãy cho chúng tôi biết bạn có thể đến chung vui cùng chúng tôi không nhé!</p>
+        <div class="rsvp-popup__actions">
+            <button class="rsvp-popup__btn rsvp-popup__btn--yes" id="rsvpPopupYes" data-i18n="rsvp_yes">Có, tôi sẽ đến</button>
+            <button class="rsvp-popup__btn rsvp-popup__btn--no" id="rsvpPopupNo" data-i18n="rsvp_no">Rất tiếc, tôi không thể</button>
+        </div>
+        <button class="rsvp-popup__later" id="rsvpPopupLater" data-i18n="rsvp_popup_later">Để sau</button>
+    </div>
+</div>
+
+<script src="script.js?v=27"></script>
+</body>
+</html>
