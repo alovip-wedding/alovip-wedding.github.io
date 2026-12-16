@@ -1144,6 +1144,18 @@
             object-position: top;
         }
 
+        /* New photos retain the original aspect ratio, without cropping. */
+        .album__item--natural {
+            aspect-ratio: auto;
+            align-self: start;
+        }
+
+        .album__item--natural img {
+            display: block;
+            height: auto;
+            object-fit: contain;
+        }
+
         .album__item__label {
             position: absolute;
             bottom: 8px;

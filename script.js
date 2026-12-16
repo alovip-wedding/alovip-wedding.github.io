@@ -1341,16 +1341,8 @@
             const items = $$('.album__item');
             let currentIdx = 0;
 
-            const albumImages = [
-                'images/album/1.jpg',
-                'images/album/2.jpg',
-                'images/album/3.jpg',
-                'images/album/4.jpg',
-                'images/album/5.jpg',
-                'images/album/6.jpg',
-                'images/album/7.jpg',
-                'images/album/8.jpg',
-            ];
+            // Derive the lightbox list from the displayed album.
+            const albumImages = Array.from(items, item => item.querySelector('img').getAttribute('src'));
 
             function showPhoto(idx) {
                 currentIdx = idx;
