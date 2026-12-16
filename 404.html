@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="vi">
 <head>
     <meta charset="UTF-8">
@@ -15,7 +15,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Dancing+Script:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=31">
+    <link rel="stylesheet" href="style.css?v=36">
 </head>
 <body>
 
@@ -209,59 +209,37 @@
             </div>
         </section>
 
-        <!-- SECTION 5: LOVE STORY -->
-        <section class="section story" data-section="story">
-            <div class="section__title anim" data-i18n="story_title">Câu chuyện tình yêu</div>
-            <div class="timeline">
-                <div class="timeline__item anim">
-                    <div class="timeline__dot"></div>
-                    <div class="timeline__year">—</div>
-                    <div class="timeline__title" data-i18n="story_1_title">Cột mốc sẽ cập nhật</div>
-                    <div class="timeline__desc" data-i18n="story_1_desc">Nội dung sẽ cập nhật.</div>
-                    <div class="timeline__img">
-                        <img src="images/wedding/album-01.jpg?v=27" loading="lazy" alt="Ảnh kỷ niệm Hữu Lập và Bích Tiên">
-                    </div>
+        <!-- SECTION 5: WEDDING FILM AND LETTER -->
+        <section class="section film" data-section="film">
+            <h2 class="section__title film__title anim" data-i18n="film_title">Thước phim của chúng mình</h2>
+            <div class="film__card anim">
+                <button class="film__preview" type="button" id="weddingFilmOpen" aria-controls="weddingFilmPlayer" aria-expanded="false">
+                    <img src="images/wedding/cover.jpg?v=31" alt="" loading="lazy">
+                    <span class="film__preview-shade" aria-hidden="true"></span>
+                    <span class="film__preview-copy">
+                        <span class="film__play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 5.5v13l10-6.5z"/></svg></span>
+                        <span class="film__play-label" data-i18n="film_play">Xem thước phim</span>
+                    </span>
+                </button>
+                <div class="film__player" id="weddingFilmPlayer" hidden></div>
+                <button class="film__close" type="button" id="weddingFilmClose" data-i18n="film_close" hidden>Đóng video</button>
+                <p class="film__caption" data-i18n="film_caption">Một thước phim nhỏ, lưu giữ những khoảnh khắc đẹp nhất của hành trình về chung một nhà.</p>
+                <a class="film__external" id="weddingFilmExternal" href="https://web.facebook.com/reel/3030863577276565/" target="_blank" rel="noopener noreferrer" data-i18n="film_facebook">Xem trên Facebook</a>
+            </div>
+        </section>
 
+        <section class="section letter" data-section="letter">
+            <div class="letter__paper anim">
+                <div class="letter__ornament" aria-hidden="true"><span class="letter__monogram"><span>L</span><span>T</span></span></div>
+                <h2 class="letter__title" data-i18n="letter_title">Thư ngỏ</h2>
+                <p class="letter__greeting" data-i18n="letter_greeting">Gửi những người thân yêu của chúng mình,</p>
+                <div class="letter__body">
+                    <p data-i18n="letter_p1">Giữa muôn vàn cuộc gặp gỡ, chúng mình thật may mắn khi tìm thấy nhau và cùng viết nên một hành trình mới.</p>
+                    <p data-i18n="letter_p2">Ngày vui ấy sẽ càng trọn vẹn hơn khi có sự hiện diện và những lời chúc phúc từ gia đình, bạn bè và những người mà chúng mình yêu quý.</p>
+                    <p data-i18n="letter_p3">Cảm ơn vì đã là một phần trong hành trình của chúng mình.</p>
                 </div>
-                <div class="timeline__item anim">
-                    <div class="timeline__dot"></div>
-                    <div class="timeline__year">—</div>
-                    <div class="timeline__title" data-i18n="story_2_title">Cột mốc sẽ cập nhật</div>
-                    <div class="timeline__desc" data-i18n="story_2_desc">Nội dung sẽ cập nhật.</div>
-                    <div class="timeline__img">
-                        <img src="images/wedding/album-02.jpg?v=27" loading="lazy" alt="Ảnh kỷ niệm Hữu Lập và Bích Tiên">
-                    </div>
-                </div>
-                <div class="timeline__item anim">
-                    <div class="timeline__dot"></div>
-                    <div class="timeline__year">—</div>
-                    <div class="timeline__title" data-i18n="story_3_title">Cột mốc sẽ cập nhật</div>
-                    <div class="timeline__desc" data-i18n="story_3_desc">Nội dung sẽ cập nhật.</div>
-                    <div class="timeline__img">
-                        <img src="images/wedding/album-04.jpg?v=27" loading="lazy" alt="Ảnh kỷ niệm Hữu Lập và Bích Tiên">
-                    </div>
-                </div>
-                <div class="timeline__item anim">
-                    <div class="timeline__dot"></div>
-                    <div class="timeline__year">—</div>
-                    <div class="timeline__title" data-i18n="story_4_title">Cột mốc sẽ cập nhật</div>
-                    <div class="timeline__desc" data-i18n="story_4_desc">Nội dung sẽ cập nhật.</div>
-                    <div class="timeline__img">
-                        <img src="images/wedding/album-08.jpg?v=27" loading="lazy" alt="Ảnh kỷ niệm Hữu Lập và Bích Tiên">
-                    </div>
-                </div>
-                <div class="timeline__item anim">
-                    <div class="timeline__dot"></div>
-                    <div class="timeline__year">—</div>
-                    <div class="timeline__title" data-i18n="story_5_title">Cột mốc sẽ cập nhật</div>
-                    <div class="timeline__desc" data-i18n="story_5_desc">Nội dung sẽ cập nhật.</div>
-                </div>
-                <div class="timeline__item anim">
-                    <div class="timeline__dot"></div>
-                    <div class="timeline__year">—</div>
-                    <div class="timeline__title" data-i18n="story_6_title">Cột mốc sẽ cập nhật</div>
-                    <div class="timeline__desc" data-i18n="story_6_desc">Nội dung sẽ cập nhật.</div>
-                </div>
+                <p class="letter__signature" data-i18n="letter_signature">Hữu Lập &amp; Bích Tiên</p>
+                <span class="letter__heart" aria-hidden="true">♡</span>
             </div>
         </section>
 
@@ -435,6 +413,6 @@
     </div>
 </div>
 
-<script src="script.js?v=31"></script>
+<script src="script.js?v=36"></script>
 </body>
 </html>

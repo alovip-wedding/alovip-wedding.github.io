@@ -82,20 +82,19 @@
                 countdown_mins: 'Phút',
                 countdown_secs: 'Giây',
                 countdown_passed: 'Chúng tôi đã thành vợ chồng! 💕',
-                // Story
-                story_title: 'Câu chuyện tình yêu',
-                story_1_title: 'Cột mốc sẽ cập nhật',
-                story_1_desc: 'Nội dung sẽ cập nhật.',
-                story_2_title: 'Cột mốc sẽ cập nhật',
-                story_2_desc: 'Nội dung sẽ cập nhật.',
-                story_3_title: 'Cột mốc sẽ cập nhật',
-                story_3_desc: 'Nội dung sẽ cập nhật.',
-                story_4_title: 'Cột mốc sẽ cập nhật',
-                story_4_desc: 'Nội dung sẽ cập nhật.',
-                story_5_title: 'Cột mốc sẽ cập nhật',
-                story_5_desc: 'Nội dung sẽ cập nhật.',
-                story_6_title: 'Cột mốc sẽ cập nhật',
-                story_6_desc: 'Nội dung sẽ cập nhật.',
+                // Wedding film and letter
+                film_title: "Thước phim của chúng mình",
+                film_play: "Xem thước phim",
+                film_caption: "Một thước phim nhỏ, lưu giữ những khoảnh khắc đẹp nhất của hành trình về chung một nhà.",
+                film_close: "Đóng video",
+                film_facebook: "Xem trên Facebook",
+                film_player_title: "Thước phim cưới Hữu Lập và Bích Tiên",
+                letter_title: "Thư ngỏ",
+                letter_greeting: "Gửi những người thân yêu của chúng mình,",
+                letter_p1: "Giữa muôn vàn cuộc gặp gỡ, chúng mình thật may mắn khi tìm thấy nhau và cùng viết nên một hành trình mới.",
+                letter_p2: "Ngày vui ấy sẽ càng trọn vẹn hơn khi có sự hiện diện và những lời chúc phúc từ gia đình, bạn bè và những người mà chúng mình yêu quý.",
+                letter_p3: "Cảm ơn vì đã là một phần trong hành trình của chúng mình.",
+                letter_signature: "Hữu Lập & Bích Tiên",
                 // Album
                 album_title: 'Album Ảnh Cưới',
                 // Wishes
@@ -195,20 +194,19 @@
                 countdown_mins: '分',
                 countdown_secs: '秒',
                 countdown_passed: '我们已经结婚啦！💕',
-                // Story
-                story_title: '爱情故事',
-                story_1_title: 'Cột mốc sẽ cập nhật',
-                story_1_desc: 'Nội dung sẽ cập nhật.',
-                story_2_title: 'Cột mốc sẽ cập nhật',
-                story_2_desc: 'Nội dung sẽ cập nhật.',
-                story_3_title: 'Cột mốc sẽ cập nhật',
-                story_3_desc: 'Nội dung sẽ cập nhật.',
-                story_4_title: 'Cột mốc sẽ cập nhật',
-                story_4_desc: 'Nội dung sẽ cập nhật.',
-                story_5_title: 'Cột mốc sẽ cập nhật',
-                story_5_desc: 'Nội dung sẽ cập nhật.',
-                story_6_title: 'Cột mốc sẽ cập nhật',
-                story_6_desc: 'Nội dung sẽ cập nhật.',
+                // Wedding film and letter
+                film_title: "我们的幸福影像",
+                film_play: "观看我们的影片",
+                film_caption: "一段小小的影片，珍藏我们携手走向幸福家园的美好瞬间。",
+                film_close: "关闭视频",
+                film_facebook: "在 Facebook 上观看",
+                film_player_title: "Hữu Lập 与 Bích Tiên 的婚礼影片",
+                letter_title: "一封信",
+                letter_greeting: "致我们亲爱的家人和朋友：",
+                letter_p1: "在无数次相遇中，我们很幸运找到了彼此，并将携手开启一段崭新的旅程。",
+                letter_p2: "有家人、朋友及我们所爱之人的陪伴与祝福，这个幸福的日子将更加圆满。",
+                letter_p3: "感谢你们成为我们人生旅程中的一部分。",
+                letter_signature: "Hữu Lập & Bích Tiên",
                 // Album
                 album_title: '婚纱相册',
                 // Wishes
@@ -308,20 +306,19 @@
                 countdown_mins: 'Minutes',
                 countdown_secs: 'Seconds',
                 countdown_passed: 'We are now married! 💕',
-                // Story
-                story_title: 'Our Love Story',
-                story_1_title: 'Cột mốc sẽ cập nhật',
-                story_1_desc: 'Nội dung sẽ cập nhật.',
-                story_2_title: 'Cột mốc sẽ cập nhật',
-                story_2_desc: 'Nội dung sẽ cập nhật.',
-                story_3_title: 'Cột mốc sẽ cập nhật',
-                story_3_desc: 'Nội dung sẽ cập nhật.',
-                story_4_title: 'Cột mốc sẽ cập nhật',
-                story_4_desc: 'Nội dung sẽ cập nhật.',
-                story_5_title: 'Cột mốc sẽ cập nhật',
-                story_5_desc: 'Content to be updated.',
-                story_6_title: 'Cột mốc sẽ cập nhật',
-                story_6_desc: 'Nội dung sẽ cập nhật.',
+                // Wedding film and letter
+                film_title: "Our Wedding Film",
+                film_play: "Watch our film",
+                film_caption: "A little film preserving the most beautiful moments of our journey toward a life together.",
+                film_close: "Close video",
+                film_facebook: "Watch on Facebook",
+                film_player_title: "Hữu Lập and Bích Tiên's wedding film",
+                letter_title: "A Letter to You",
+                letter_greeting: "To our dear family and friends,",
+                letter_p1: "Among countless encounters, we feel truly fortunate to have found each other and to begin a new chapter together.",
+                letter_p2: "Our special day will be even more meaningful with the presence and blessings of our family, friends, and those we hold dear.",
+                letter_p3: "Thank you for being part of our journey.",
+                letter_signature: "Hữu Lập & Bích Tiên",
                 // Album
                 album_title: 'Wedding Album',
                 // Wishes
@@ -642,29 +639,103 @@
         bgMusic.loop = true;
         bgMusic.volume = 0.5;
         let isPlaying = false;
+        let videoOpen = false;
+        let resumeMusicOnClose = false;
+        let musicPlayAttempt = 0;
+
+        function setMusicPlaying(playing) {
+            isPlaying = playing;
+            musicBtn.classList.toggle('playing', playing);
+            musicBtn.setAttribute('aria-pressed', String(playing));
+        }
+
+        function pauseMusic() {
+            musicPlayAttempt++;
+            bgMusic.pause();
+            setMusicPlaying(false);
+        }
 
         function tryPlayMusic() {
-            if (isPlaying) return;
+            if (videoOpen || isPlaying) return;
+            const attempt = ++musicPlayAttempt;
             bgMusic.play().then(() => {
-                isPlaying = true;
-                musicBtn.classList.add('playing');
+                if (attempt !== musicPlayAttempt || videoOpen) {
+                    if (videoOpen) bgMusic.pause();
+                    return;
+                }
+                setMusicPlaying(!bgMusic.paused);
             }).catch(() => {
-                // Browser blocked autoplay, user can click music button
+                if (attempt === musicPlayAttempt) setMusicPlaying(false);
             });
         }
 
         musicBtn.addEventListener('click', () => {
-            if (isPlaying) {
-                bgMusic.pause();
-                isPlaying = false;
-                musicBtn.classList.remove('playing');
-            } else {
-                bgMusic.play().then(() => {
-                    isPlaying = true;
-                    musicBtn.classList.add('playing');
-                }).catch(() => {});
-            }
+            if (videoOpen) return;
+            if (isPlaying || !bgMusic.paused) pauseMusic();
+            else tryPlayMusic();
         });
+
+        // Load the official Facebook player only after the guest chooses to watch.
+        // The cross-origin iframe has no dependable native ended event.
+        // Closing the player restores the music only if it was playing before.
+        const filmOpen = $('#weddingFilmOpen');
+        const filmClose = $('#weddingFilmClose');
+        const filmPlayer = $('#weddingFilmPlayer');
+        const filmExternal = $('#weddingFilmExternal');
+
+        if (filmOpen && filmClose && filmPlayer && filmExternal) {
+            function closeWeddingFilm(restoreMusic = true) {
+                if (!videoOpen) return;
+                const resume = restoreMusic && resumeMusicOnClose;
+                videoOpen = false;
+                resumeMusicOnClose = false;
+                filmPlayer.replaceChildren();
+                filmPlayer.hidden = true;
+                filmClose.hidden = true;
+                filmOpen.hidden = false;
+                filmOpen.setAttribute('aria-expanded', 'false');
+                musicBtn.disabled = false;
+                if (resume) tryPlayMusic();
+            }
+
+            filmOpen.addEventListener('click', () => {
+                if (videoOpen) return;
+                resumeMusicOnClose = isPlaying || !bgMusic.paused;
+                videoOpen = true;
+                pauseMusic();
+                musicBtn.disabled = true;
+                filmOpen.hidden = true;
+                filmOpen.setAttribute('aria-expanded', 'true');
+                filmPlayer.hidden = false;
+                filmClose.hidden = false;
+
+                const width = Math.min(320, Math.max(220, Math.round(filmPlayer.clientWidth)));
+                const url = new URL('https://web.facebook.com/plugins/video.php');
+                url.searchParams.set('href', 'https://web.facebook.com/reel/3030863577276565/');
+                url.searchParams.set('show_text', '0');
+                url.searchParams.set('width', String(width));
+                const iframe = document.createElement('iframe');
+                iframe.title = t('film_player_title');
+                iframe.width = String(width);
+                iframe.height = String(Math.round(width * 16 / 9));
+                iframe.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen; web-share';
+                iframe.allowFullscreen = true;
+                iframe.setAttribute('scrolling', 'no');
+                iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+                iframe.src = url.href;
+                filmPlayer.replaceChildren(iframe);
+            });
+
+            filmClose.addEventListener('click', () => {
+                closeWeddingFilm();
+                filmOpen.focus({preventScroll: true});
+            });
+
+            filmExternal.addEventListener('click', () => {
+                closeWeddingFilm(false);
+                pauseMusic();
+            });
+        }
 
         /* ============================================================
    0b. LANGUAGE SELECT
