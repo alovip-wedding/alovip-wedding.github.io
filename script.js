@@ -108,8 +108,7 @@
                 wishes_thanks: 'Cảm ơn lời chúc của bạn! 💝',
                 wishes_change: 'Thay đổi lời chúc',
                 wishes_load_more: 'Xem thêm lời chúc',
-                gift_title: 'Mừng cưới',
-                gift_note: 'Nếu thuận tiện, xin gửi một chút yêu thương qua mã QR này ♡',
+                gift_note: 'Cảm ơn bạn đã chung vui',
                 // Banking
                 banking_title: 'Mừng Cưới Online',
                 banking_intro: 'Sự hiện diện của bạn là niềm vui và là món quà quý giá nhất. Nếu muốn gửi thêm lời chúc phúc...',
@@ -220,8 +219,7 @@
                 wishes_thanks: '感谢您的祝福！💝',
                 wishes_change: '修改祝福',
                 wishes_load_more: '查看更多祝福',
-                gift_title: '囍礼',
-                gift_note: '若方便，您可以通过二维码送上一份心意 ♡',
+                gift_note: '感谢您与我们分享喜悦',
                 // Banking
                 banking_title: '在线贺礼',
                 banking_intro: '您的到来就是最珍贵的礼物。如果您想送上更多祝福...',
@@ -332,8 +330,7 @@
                 wishes_thanks: 'Thank you for your wishes! 💝',
                 wishes_change: 'Edit wish',
                 wishes_load_more: 'Load more wishes',
-                gift_title: 'Wedding gift',
-                gift_note: 'If you wish, you can send a little love via this QR code ♡',
+                gift_note: 'Thank you for celebrating with us',
                 // Banking
                 banking_title: 'Online Wedding Gift',
                 banking_intro: 'Your presence is the greatest gift. If you would like to send your blessings...',
