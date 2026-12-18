@@ -806,6 +806,89 @@
             transform: translateY(-1px)
         }
 
+        /* ===== DRESS CODE ===== */
+        .dress-code {
+            background: #fcf6ef;
+            padding: 40px 24px;
+        }
+        .dress-code__card {
+            width: 100%;
+            max-width: 380px;
+            text-align: center;
+            background: #fffaf4;
+            border: 1px solid rgba(178, 138, 64, 0.3);
+            border-radius: 18px;
+            padding: 26px 14px 28px;
+            box-shadow: 0 6px 22px rgba(92, 10, 10, 0.045);
+        }
+        .dress-code__ornament {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 7px;
+            color: #b28a40;
+            margin: 0 0 14px;
+        }
+        .dress-code__ornament span { width: 42px; height: 1px; background: #b28a40; }
+        .dress-code__ornament b { font-size: 19px; font-weight: normal; line-height: 1; }
+        .dress-code__title {
+            font: 600 28px/1.25 'Playfair Display', Georgia, serif;
+            color: #8a2521;
+            margin-bottom: 10px;
+        }
+        .dress-code__style {
+            font: italic 19px/1.4 'Cormorant Garamond', Georgia, serif;
+            color: #79534a;
+        }
+        .dress-code__palette {
+            display: grid;
+            grid-template-columns: repeat(5, minmax(0,1fr));
+            gap: 5px;
+            list-style: none;
+            padding: 0;
+            margin: 22px auto 20px;
+        }
+        .dress-code__palette li {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 7px;
+            min-width: 0;
+            font-size: 13px;
+            font-weight: 600;
+            line-height: 1.2;
+            color: #79534a;
+            overflow-wrap: break-word;
+        }
+        .dress-code__swatch {
+            display: block;
+            width: min(100%, 46px);
+            aspect-ratio: 1;
+            border-radius: 50%;
+            background: var(--swatch);
+            border: 1px solid rgba(121,83,74,.08);
+        }
+        .dress-code__note {
+            font-size: 17px;
+            line-height: 1.55;
+            color: #79534a;
+            margin: 0 auto 16px;
+        }
+        .dress-code__closing {
+            font: italic 16px/1.4 'Cormorant Garamond', Georgia, serif;
+            color: #8a2521;
+        }
+        @media (max-width: 360px) {
+            .dress-code { padding: 32px 16px; }
+            .dress-code__card { padding-inline: 10px; }
+            .dress-code__palette { gap: 4px; }
+            .dress-code__palette li { font-size: 12px; }
+            .dress-code__note { font-size: 16px; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .dress-code__card.anim { opacity: 1; transform: none; transition: none; }
+        }
+
         /* ===== SECTION 4: COUNTDOWN ===== */
         .countdown {
             background: linear-gradient(160deg, #5C0A0A, #8B0000, #B22222);

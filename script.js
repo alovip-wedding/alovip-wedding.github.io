@@ -34,6 +34,15 @@
 
         const TRANSLATIONS = {
             vi: {
+                // Dress code
+                dress_title: "Dress Code",
+                dress_style: "Elegant &amp; Timeless",
+                dress_black: "Đen",
+                dress_wine: "Đỏ rượu",
+                dress_blue: "Xanh pastel",
+                dress_rose: "Hồng đất",
+                dress_beige: "Be champagne",
+                dress_note: "Nếu thuận tiện, hãy lựa chọn trang phục theo những gam màu gợi ý để cùng chúng mình lưu giữ những khoảnh khắc thật đẹp nhé!",
                 // Cover
                 cover_title: 'Thư mời cưới',
                 cover_date: '08.01.2027',
@@ -145,6 +154,15 @@
                 notfound_msg: 'Không tìm thấy thiệp mời',
             },
             zh: {
+                // Dress code
+                dress_title: "着装建议",
+                dress_style: "Elegant &amp; Timeless",
+                dress_black: "黑色",
+                dress_wine: "酒红色",
+                dress_blue: "浅蓝色",
+                dress_rose: "玫瑰粉",
+                dress_beige: "香槟米色",
+                dress_note: "如方便，欢迎选择以下色系的服装，与我们一起留下美好的婚礼回忆！",
                 // Cover
                 cover_title: '婚礼邀请函',
                 cover_date: '2027年1月8日',
@@ -256,6 +274,15 @@
                 notfound_msg: '未找到邀请函',
             },
             en: {
+                // Dress code
+                dress_title: "Dress Code",
+                dress_style: "Elegant &amp; Timeless",
+                dress_black: "Black",
+                dress_wine: "Burgundy",
+                dress_blue: "Pastel blue",
+                dress_rose: "Dusty rose",
+                dress_beige: "Champagne beige",
+                dress_note: "If convenient, please choose an outfit in one of these suggested colors and help us capture beautiful memories together!",
                 // Cover
                 cover_title: 'Wedding Invitation',
                 cover_date: 'January 8, 2027',
