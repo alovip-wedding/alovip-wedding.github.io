@@ -12,7 +12,8 @@
         }
 
         body {
-            font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+            font-family: var(--font-reading);
+            font-variant-numeric: lining-nums;
             color: var(--text-dark);
             background: var(--bg-desktop);
             overflow-x: hidden;
@@ -44,6 +45,7 @@
 
         /* ===== CSS VARIABLES ===== */
         :root {
+            --font-reading: 'Times New Roman', 'Noto Serif', serif;
             --red: #B22222;
             --red-dark: #8B0000;
             --red-deep: #5C0A0A;
@@ -837,7 +839,7 @@
             margin-bottom: 10px;
         }
         .dress-code__style {
-            font: italic 19px/1.4 'Cormorant Garamond', Georgia, serif;
+            font: italic 19px/1.4 var(--font-reading);
             color: #79534a;
         }
         .dress-code__palette {
@@ -875,7 +877,7 @@
             margin: 0 auto 16px;
         }
         .dress-code__closing {
-            font: italic 16px/1.4 'Cormorant Garamond', Georgia, serif;
+            font: italic 16px/1.4 var(--font-reading);
             color: #8a2521;
         }
         @media (max-width: 360px) {
@@ -1029,7 +1031,7 @@
         }
 
         .film__play-label {
-            font: 600 18px 'Cormorant Garamond', Georgia, serif;
+            font: 600 18px var(--font-reading);
             text-shadow: 0 1px 6px #250909;
         }
 
@@ -1574,7 +1576,7 @@
         .wedding-gift__note {
             margin: 14px 0 0;
             color: #79534a;
-            font-family: 'Cormorant Garamond', Georgia, serif;
+            font-family: var(--font-reading);
             font-size: 18px;
             font-style: italic;
             line-height: 1.4;
@@ -2294,4 +2296,29 @@
         /* ===== UTILITY ===== */
         .stagger > * {
             transition-delay: calc(var(--i, 0) * 0.1s)
+        }
+
+        /* Readable classical body typography, with full-height numerals. */
+        .cover__date, .cover__invite, .cover__btn,
+        .guest-invite-label, .hero__kinhMoi, .couple__role,
+        .countdown__number, .rsvp__counter-val {
+            font-family: var(--font-reading);
+        }
+        .cover__date, .event-card__detail, .countdown__number,
+        .rsvp__counter-val, .footer__date, .bank-card__account {
+            font-variant-numeric: lining-nums tabular-nums;
+        }
+        .event-card__detail {
+            font-size: 16px;
+            line-height: 1.55;
+        }
+        .event-card__detail span:last-child {
+            min-width: 0;
+            overflow-wrap: break-word;
+        }
+        .event-card__map {
+            font-size: 15px;
+        }
+        .wishes__form input, .wishes__form textarea, .rsvp__input {
+            font-size: 16px;
         }
