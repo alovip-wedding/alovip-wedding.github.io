@@ -45,7 +45,7 @@
 
         /* ===== CSS VARIABLES ===== */
         :root {
-            --font-reading: 'Times New Roman', 'Noto Serif', serif;
+            --font-reading: 'Noto Serif', 'Times New Roman', serif;
             --red: #B22222;
             --red-dark: #8B0000;
             --red-deep: #5C0A0A;
@@ -844,7 +844,7 @@
         }
         .dress-code__palette {
             display: grid;
-            grid-template-columns: repeat(5, minmax(0,1fr));
+            grid-template-columns: repeat(4, minmax(0,1fr)) minmax(0,1.25fr);
             gap: 5px;
             list-style: none;
             padding: 0;
@@ -861,6 +861,10 @@
             line-height: 1.2;
             color: #79534a;
             overflow-wrap: break-word;
+        }
+        .dress-code__palette li > span:last-child {
+            max-width: 100%;
+            overflow-wrap: anywhere;
         }
         .dress-code__swatch {
             display: block;
