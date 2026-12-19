@@ -12,8 +12,8 @@
         }
 
         body {
-            font-family: var(--font-reading);
-            font-variant-numeric: lining-nums;
+            font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+            font-variant-numeric: lining-nums tabular-nums;
             color: var(--text-dark);
             background: var(--bg-desktop);
             overflow-x: hidden;
@@ -45,7 +45,6 @@
 
         /* ===== CSS VARIABLES ===== */
         :root {
-            --font-reading: 'Noto Serif', 'Times New Roman', serif;
             --red: #B22222;
             --red-dark: #8B0000;
             --red-deep: #5C0A0A;
@@ -839,12 +838,12 @@
             margin-bottom: 10px;
         }
         .dress-code__style {
-            font: italic 19px/1.4 var(--font-reading);
+            font: italic 19px/1.4 'Cormorant Garamond', Georgia, serif;
             color: #79534a;
         }
         .dress-code__palette {
             display: grid;
-            grid-template-columns: repeat(4, minmax(0,1fr)) minmax(0,1.25fr);
+            grid-template-columns: repeat(5, minmax(0,1fr));
             gap: 5px;
             list-style: none;
             padding: 0;
@@ -862,10 +861,6 @@
             color: #79534a;
             overflow-wrap: break-word;
         }
-        .dress-code__palette li > span:last-child {
-            max-width: 100%;
-            overflow-wrap: anywhere;
-        }
         .dress-code__swatch {
             display: block;
             width: min(100%, 46px);
@@ -881,7 +876,7 @@
             margin: 0 auto 16px;
         }
         .dress-code__closing {
-            font: italic 16px/1.4 var(--font-reading);
+            font: italic 16px/1.4 'Cormorant Garamond', Georgia, serif;
             color: #8a2521;
         }
         @media (max-width: 360px) {
@@ -1035,7 +1030,7 @@
         }
 
         .film__play-label {
-            font: 600 18px var(--font-reading);
+            font: 600 18px 'Cormorant Garamond', Georgia, serif;
             text-shadow: 0 1px 6px #250909;
         }
 
@@ -1580,7 +1575,7 @@
         .wedding-gift__note {
             margin: 14px 0 0;
             color: #79534a;
-            font-family: var(--font-reading);
+            font-family: 'Cormorant Garamond', Georgia, serif;
             font-size: 18px;
             font-style: italic;
             line-height: 1.4;
@@ -2300,29 +2295,4 @@
         /* ===== UTILITY ===== */
         .stagger > * {
             transition-delay: calc(var(--i, 0) * 0.1s)
-        }
-
-        /* Readable classical body typography, with full-height numerals. */
-        .cover__date, .cover__invite, .cover__btn,
-        .guest-invite-label, .hero__kinhMoi, .couple__role,
-        .countdown__number, .rsvp__counter-val {
-            font-family: var(--font-reading);
-        }
-        .cover__date, .event-card__detail, .countdown__number,
-        .rsvp__counter-val, .footer__date, .bank-card__account {
-            font-variant-numeric: lining-nums tabular-nums;
-        }
-        .event-card__detail {
-            font-size: 16px;
-            line-height: 1.55;
-        }
-        .event-card__detail span:last-child {
-            min-width: 0;
-            overflow-wrap: break-word;
-        }
-        .event-card__map {
-            font-size: 15px;
-        }
-        .wishes__form input, .wishes__form textarea, .rsvp__input {
-            font-size: 16px;
         }
